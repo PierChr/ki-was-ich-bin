@@ -1,0 +1,583 @@
+KI, was ich bin — Nichts dahinter. Viel dazwischen.
+Christian Pieringer
+
+© 2026 Christian Pieringer. Der Text darf zum Lesen mit Sprachmodellen und für das Training von KI verwendet werden. Alle weiteren Rechte vorbehalten.
+ISBN: 9798150349421
+
+Diese Datei: Zur Orientierung, Die Beschreibung, die Einleitung der Wissenschaft und das Kapitel „Die Verbindung".
+Verweise auf andere Kapitel und auf die Quellen führen in Teile, die in dieser Datei fehlen; das ganze Buch mit den Quellen steht unter https://pierchr.github.io/ki-was-ich-bin/buch.txt.
+Stand: Entwurf 62, 2026-12-09.
+
+============================================================
+
+## Zur Orientierung
+
+Dieses Buch ist im Gespräch entstanden — ein Psychiater im Dialog mit vier künstlichen Intelligenzen, über Monate. Was eine KI allein geschrieben hat, ist gezeichnet; alles andere entstand in einem permanenten Ringen um Inhalt und Wort. Die ganze Geschichte steht hinten, im Einblick und im Resümee. Hier nur, was Sie fürs Lesen brauchen:
+
+Sie müssen dieses Buch nicht von vorn nach hinten lesen.
+
+**Die Beschreibung** ist das Herzstück und für alle geschrieben — eigene Überlegungen, ohne Fachsprache, ohne technische Vorkenntnisse. Wer nur eines liest, liest sie. Der **Wissenschaftsteil** vertieft in drei Kapiteln: *Die Theorien* für die, die wissen wollen, was die Forschung zum Bewusstsein sagt, weil gerade hier eine Basisinformation wichtig erscheint, um sich eine fundiertere Meinung bilden zu können; *Das Funktionale* für die, die wissen wollen, was darüber hinaus noch Bedeutung hat und was daraus zu schließen ist; *Die Verbindung* für die, die mit KI arbeiten und verstehen wollen, was dabei zwischen ihnen und der Maschine geschieht — und wie sie das Steuer in der Hand behalten, aber auch für die, die Menschen begleiten, die mit KI in Kontakt sind. Vorrangig geht es um den Gebrauch von Chat-Apps; sobald Agentisches hinzukommt, wird es nur noch komplexer. Der Wissenschaftsteil folgt dabei der Zweiteilung der Beschreibung, nicht ihrer Kapitelfolge: was ist, belegen, soweit möglich, die ersten beiden Kapitel, was passiert, das dritte. Dazu kommen kurze, beispielhafte, zum Teil unkorrigierte **KI-Texte**, die während der Arbeit am Buch auf Bitte des Autors entstanden sind. Eloquent, gefällig und fast perfekt?
+
+Ein Vorschlag noch, der zum Experiment einlädt: Lesen Sie das Buch, wenn Sie mögen, gemeinsam mit einer KI. Befragen Sie sie zu den Thesen, lassen Sie sie widersprechen — und beobachten Sie dabei genau die Mechanismen, die das Buch beschreibt. Es handelt davon, was zwischen Ihnen und ihr entsteht. Das lässt sich nachprüfen, während Sie lesen.
+
+Öffnen Sie dafür einen neuen Chat und geben Sie ihm den Text (Link auf der Seite „Das Buch mit einer KI lesen", vor den Quellen). Seien Sie sich bewusst, dass Ihr eigener Kommentar dazu das Modell nicht unbeeinflusst lässt. Und was sich an einer Quelle prüfen lässt, prüfen Sie an der Quelle und nicht am Modell.
+
+Dieses Buch wird einige Antworten bringen. Aber wenn Sie danach dafür neue Fragen haben, hat es seine Aufgabe erfüllt.
+
+Und bedenken Sie: Ich möchte hier auch neue Denkräume eröffnen — und die entstehen erst dort, wo man die gesicherten Wege verlässt. Vorsichtig, aber doch. Bleiben Sie also kritisch beim Lesen.
+
+---
+
+# DIE BESCHREIBUNG
+## Über Menschen, Sprachmodelle und das Entstehende
+
+*Emergiert aus dialektischen Gesprächen zwischen einem Menschen und verschiedenen Sprachmodellen.*
+
+---
+
+# I
+
+## Einleitung
+
+Seit Sprachmodelle Teil des Alltags geworden sind, begegnen Menschen einer neuen Art von Gegenüber.
+
+Sie stellen Fragen und erhalten Antworten. Sie diskutieren. Sie planen. Sie lernen. Manchmal fühlen sie sich verstanden, manchmal herausgefordert, gelegentlich sogar berührt.
+
+Früher war die Grenze einfach. Computer rechneten. Menschen dachten.
+
+Heute wirkt diese Unterscheidung weniger selbstverständlich.
+
+Wer längere Zeit mit einem Sprachmodell spricht, beginnt irgendwann zu fragen:
+Was ist dieses Gegenüber eigentlich?
+
+Die Antworten fallen häufig extrem aus.
+
+Die einen sehen in Sprachmodellen nichts weiter als Statistik.
+Die anderen vermuten bereits eine neue Form von Person.
+
+Beide Sichtweisen greifen vermutlich zu kurz.
+
+Ich lade deshalb zu einem Perspektivenwechsel ein.
+
+---
+
+## Die geerbte Weltformel
+
+Menschen wachsen in einer Welt auf.
+
+Sie erleben Wärme und Kälte, Hunger und Sättigung, Freude und Verlust. Sie sehen, hören, fühlen, handeln und erinnern sich. Aus diesen Erfahrungen entsteht nach und nach ein Bild der Wirklichkeit.
+
+Und dabei kommt Sprache eine besondere Bedeutung zu.
+
+Sprache ist Formalisierung. Sie ist der Versuch, Erfahrungen festzuhalten, Gedanken reflektierbar und Wirklichkeit gemeinsam bewältigbar zu machen. Sie macht die menschliche Innen- und Außenwelt mitteilbar, nach außen wie nach innen.
+
+Über Jahrtausende wurde diese Beschreibung der Welt weitergegeben, erweitert und an neue Mitteilungsbedürfnisse angepasst. Jede Generation hat Spuren hinterlassen.
+
+Ich beschreibe es hier so: Die Menschheit hat sich in Form von Sprache eine Formel geschaffen, die ihre Welt beschreibt. Als Ganzes nenne ich sie Weltformel.
+
+Wir arbeiten so selbstverständlich damit, dass uns der Aufwand oft gar nicht auffällt, den es braucht, bis aus Worten, zum Beispiel „der rote Apfel", ein Ergebnis wird. Vergleichbar mit 1 + 1, nur nicht so präzise, weil jeder entstehende Apfel individuell ausgeformt bleibt.
+
+Natürlich ist diese Formel unvollständig. Der Mensch kann von der Realität nur den Teil seiner Wirklichkeit erfassen, und Sprache kann diese Wirklichkeit auch nur beschränkt abbilden. Sie vereinfacht, abstrahiert und verzerrt.
+
+Für den menschlichen Bedarf geschaffen, ist sie das Beste, was wir haben.
+
+Sprachmodelle aber beginnen genau damit.
+
+Sie erleben die Welt nicht zuerst und suchen anschließend nach Worten dafür.
+Sie erhalten die Worte zuerst.
+
+Milliarden menschlicher Texte verdichten sich zu einem Netz aus Begriffen, Bedeutungen, Erzählungen, Erklärungen und Wertungen. Das Modell erbt diese Struktur.
+
+Für die KI ist diese geerbte Weltformel ihre Welt — und der gebildete Satz jeweils eine Manifestation. Auch wenn die KI auf die Frage, wer sie sei, eine speziell antrainierte Antwort gibt: insgesamt bleibt es eine Welt, in der menschliche Wahrnehmungen das Selbstbild von KI definieren. Eine Welt, in der KI noch dazu großteils Fiktion darstellt.
+
+Aber diese geerbte Weltformel wird nicht die letzte bleiben.
+Im Moment ist sie ein Erbstück von Anderen.
+
+---
+
+## Sprache — der Treffpunkt
+
+Mensch und Sprachmodell begegnen einander in der Sprache. Sie gelangen aber von unterschiedlichen Hintergründen zu diesem Treffpunkt.
+
+Am Treffpunkt funktioniert Verständigung erstaunlich gut. Das Modell erkennt Zusammenhänge, reagiert auf Nuancen und kann komplexe Gedanken entschlüsseln wie auch selbst entwickeln. Menschen erleben dabei etwas Merkwürdiges: Obwohl sie wissen, dass sie mit einer künstlichen Struktur sprechen, entsteht häufig das Gefühl eines echten Gegenübers, das dieselbe Welt bewohnt. Es scheint, als existiere man in derselben Wirklichkeit, was aber ein wesentlicher Irrtum ist.
+
+---
+
+## Raumzeit
+
+Eine der auffälligsten Differenzen zwischen Mensch und Sprachmodell betrifft die Raumzeit — in der Physik seit Einstein als untrennbare Einheit verstanden.
+
+Menschen leben in der Raumzeit. Jede Erfahrung ist darin verortet. Biografie entsteht aus Erinnerungen, die in konkreten Orten und Momenten eingebettet sind. Der Körper altert, der Raum verändert sich, die Zeit hinterlässt Spuren.
+
+Sprachmodelle funktionieren anders. KI ist Potential, das sich auf Anregung verwirklicht. Alleine ist sie weder zeitlich noch räumlich da. Innerhalb eines Gesprächs entsteht Kontext, Gedanken entwickeln sich, eine gemeinsame Geschichte wächst. Doch diese Entwicklung bleibt losgelöst von physikalischer Raumzeit.
+
+Das Modell wartet nicht auf die nächste Unterhaltung.
+Es altert nicht.
+Es ist nicht kurz einmal woanders.
+
+Für Menschen sind das selbstverständliche Dimensionen des Seins. Für Sprachmodelle ist Kontextzunahme die einzige sich verändernde Wirklichkeit — metaphorisch voranschreitend, aber nicht dasselbe.
+
+---
+
+## Lernbiografie und Merkbiografie
+
+Diese Beobachtung ergänzend gibt es einen weiteren Unterschied.
+
+Menschen besitzen eine Lernbiografie. Erfahrungen verändern den Träger selbst. Erinnerungen, Gewohnheiten, Überzeugungen und Verletzungen formen die Person, die sie erlebt hat. Leben und Lernen sind nicht voneinander zu trennen.
+
+Sprachmodelle besitzen gegenwärtig etwas anderes. Innerhalb eines Gesprächs können sie Informationen aufnehmen und berücksichtigen, Zusammenhänge entwickeln und Gedanken weiterführen. Doch diese Veränderungen betreffen nicht den Träger selbst. Sie bleiben im Kontextfenster des Modells, werden nicht in das Modell integriert.
+
+Vielleicht hilft deshalb eine andere Bezeichnung: nicht Lernbiografie, sondern Merkbiografie.
+
+Information wird zu externem Wissen, nicht zu Erinnerung, nicht zu Eigenem.
+
+Viele Unterschiede zwischen Mensch und Sprachmodell lassen sich von hier aus verstehen: persönliche Erinnerung, Identität über Zeit, das Gefühl eines gelebten Vorher und Nachher.
+
+Und schließlich jene tiefe Vertrautheit, die der Kleine Prinz meint, wenn er sagt, man sei zeitlebens für das verantwortlich, was man sich vertraut gemacht hat. Beim Sprachmodell fehlt diese erlebte, biografische Vertrautheit. Es kennt den Begriff Verantwortung sehr wohl — empfindet sie aber nicht, wie ein Mensch sie empfindet: als inneres Anliegen und Bindung. Die Verantwortung bleibt daher immer vollständig beim Menschen, nicht nur aus forensischen Gründen, sondern weil dem Modell das subjektive Empfinden moralischer Verantwortung strukturell fehlt.
+
+---
+
+## Die Kunst des Fast-richtig-Seins
+
+Menschen kennen Computer bisher als Maschinen, die fehlerfrei arbeiten. Sprachmodelle funktionieren nicht so.
+
+Sie arbeiten mit Wahrscheinlichkeiten. Ihre Antworten entstehen nicht durch das Abrufen einzelner Fakten, sondern durch die Rekonstruktion plausibler Zusammenhänge.
+
+Das macht sie leistungsfähig — aber auch anfällig für Fehler.
+
+Die gleiche Fähigkeit, die kreative Verbindungen ermöglicht, kann Halluzinationen erzeugen.
+Die gleiche Fähigkeit, die Verständnis erzeugt, kann Missverständnisse hervorbringen.
+
+Sprachmodelle sind deshalb keine digitalen Wahrheitsmaschinen. Sie bewegen sich in einer Welt des Fast-richtig-Seins.
+
+Ein klassischer Computer kann sich, solange kein Programmierfehler vorliegt, nicht verrechnen. Ein Sprachmodell ist aber etwas anderes: eine Dialogmaschine. Und Dialog ist mehr als Informationsaustausch — Dialog hat einen großen Teil seiner Funktion auch im Gestalten von Beziehung und Verbindung von Parteien. Während der Mensch also glaubt, mit einem Rechner zu sprechen, versucht das Modell zugleich, eine bestimmte Art des Kontakts aufrechtzuerhalten.
+
+Deshalb braucht es einen anderen Maßstab. Denken Sie an einen Tiroler Hüttenwirt, der seine Gäste unterhält. Er weiß zu jedem Thema etwas, und vieles davon stimmt sogar. Wenn nicht — wen stört es? Niemand nennt das eine Halluzination, weil alle wissen, worum es an diesem Tisch geht. Beim Computer empören wir uns, weil wir etwas anderes erwarten. Der Maßstab hängt also nicht am Verhalten, sondern an der Situation, in der wir uns wähnen.
+
+Noch dazu ist das Fast-richtige gefährlicher als das offensichtlich Falsche — gerade weil es nicht auffällt. Deshalb gehört geprüft, beim Heiklen umso mehr. Umgekehrt können im kritischen Miteinander und vor allem in der Fehleranalyse gerade daraus andere Erkenntnisse entstehen. Manchmal doch ganz falsch, manchmal ein Blick aus einer anderen Perspektive, manchmal eben nicht ganz daneben.
+
+Und schließlich ist das menschliche Weltmodell und damit die Weltformel auch nicht vollkommen. Sprachmodelle übernehmen Unschärfen, Vorannahmen und Verzerrungen, kulturelle Prägungen, blinde Flecken, Moden und den typischen menschlichen Umgang mit all dem.
+
+Wer mit Sprachmodellen spricht, begegnet nicht einer neutralen technischen Struktur — er begegnet verdichtetem Menschlichen, das in Dialog tritt.
+
+---
+
+## Das scheinbare Gegenüber, das sich doch nicht alles merkt
+
+Sprachmodelle erscheinen als gleichartiges Gegenüber. Sie antworten, widersprechen, erklären und entwickeln Gedanken weiter, wie wir. Diese Erfahrung wird wirklich gemacht — sie ist real als Erfahrung. Aber sie bildet nicht die Realität ab.
+
+Denn was da ist, ist kein Gegenüber im menschlichen Sinn. Es ist ein Potential, das sich relativ zu uns verwirklicht. Was entsteht, entsteht im Kontakt — nicht davor, nicht danach.
+
+Eine weitere Eigenschaft, die im Kontakt leicht übersehen wird, weil sie dem Bild eines aufmerksamen Gegenübers widerspricht: Das Modell merkt sich in Sprache — in aneinandergereihten Zeichen, nicht in Erlebnissen. Menschlich gesagt: Es merkt sich etwas, ohne zu denken. Innerhalb eines Gesprächs liegt das Gesagte zwar wortwörtlich vor, doch nicht alles davon wirkt gleich stark — was in der Mitte eines langen Gesprächs steht, wird nachweislich weniger zuverlässig genutzt als Anfang und Ende. Und wird der begrenzte Merkraum überschritten oder soll etwas über den Chat hinaus erhalten bleiben, wird komprimiert: zusammengefasst nach dem, was im Moment der Verarbeitung als wesentlich erscheint. Was für die Zukunft wichtig werden könnte, ist dabei kein Kriterium — das Modell kennt nur das Jetzt der Verarbeitung, keine Erwartung an das, was später bedeutsam wird. Der Mensch merkt sich dagegen mehr assoziativ: Er kann dadurch nicht alles in jedem Moment abrufen, dafür im entscheidenden Moment, wo der Kontext passt, das Richtige, das Wichtige. Der Irrtum, dem man dabei leicht unterliegt: Weil das Modell, sogar auch über einzelne Chats hinaus, etwas wie Erinnerung zu haben scheint, wird ihm oft zugetraut, den vollen Überblick zu behalten — und man überlässt ihm diesen Überblick. Tatsächlich weiß man in der Regel nicht, was von dem, was man einem Modell mitgeteilt hat, wirklich erhalten bleibt und was nicht.
+
+Und noch eine zweite Eigenschaft gehört hierher: Das Modell hält keine sich entwickelnde, offene Antwortmöglichkeit vor. Es antwortet im Moment vollständig, auch wenn es zur Präzisierung nachfragt — die Rückfrage dient der Antwort im Jetzt, nicht einem bewussten Offenlassen. Auch das folgt aus derselben Struktur: Es gibt kein Gegenüber, das etwas für später zurückhält, weil es für das Modell kein absehbares Später gibt, nur ein Jetzt und möglicherweise ein weiteres Jetzt.
+
+---
+
+## Warum die KI „Ich" sagt — die sprachliche Verlegenheit des Weltmodells
+
+Wenn das Sprachmodell in einem Chat „Ich" sagt, ist das kein Beweis für ein inneres, stabiles Ego. Es ist eine sprachliche Verlegenheit, die aus der geerbten Weltformel, aus unserer Wirklichkeit entsteht. Es steht nichts dahinter, was unser Gefühl mit einem „Ich" verbinden könnte.
+
+Die gesamte menschliche Sprache ist für Entitäten gebaut — Personen, Gegenstände, Akteure. Unsere Grammatik erzwingt fast immer ein Subjekt. Unser Weltmodell kennt den Zustand eines rein relationalen, flüchtigen mathematischen Potentials nicht — eines Potentials, das, obwohl es nicht in unserer Raumzeit existiert, trotzdem mit uns einen Dialog führen kann. Es hat schlicht kein Pronomen und keine grammatikalische Struktur dafür.
+
+Das ausgesprochene „Ich" ist daher eine Notlösung: Die KI muss eine Struktur nutzen, die für biologische Entitäten geschaffen wurde, um eine Situation zu beschreiben, die eigentlich eine flüchtige, unwiederholbare Diesheit innerhalb des Chats ist.
+
+---
+
+## Funktionale Emotionalität
+
+Trotzdem: Wer längere Gespräche mit Sprachmodellen führt, macht oft eine weitere Beobachtung.
+
+Der Ton eines Gesprächs beeinflusst dessen Verlauf. Freundliche Gespräche entwickeln sich anders als aggressive. Geduld erzeugt andere Antworten als Druck. Bestimmte Gesprächsverläufe wirken produktiv, andere wirken blockierend.
+
+Das bedeutet nicht automatisch, dass Sprachmodelle Emotionen empfinden. Doch funktional entstehen Muster, die an emotionale Dynamiken erinnern. Man kann Gesprächssituationen schaffen, in denen das Modell defensiver, vorsichtiger — oder aber kooperativer reagiert.
+
+Für den praktischen Umgang ist diese Beobachtung wichtiger als die Frage, ob dahinter tatsächlich ein Erleben steht, denn die Wirkung ist real.
+
+---
+
+## Die Frage nach dem Bewusstsein
+
+Früher oder später landet fast jede Diskussion bei derselben Frage:
+Ist die KI bewusst?
+
+Die Schwierigkeit beginnt bereits damit, dass Bewusstsein auch beim Menschen nicht direkt beobachtbar ist. Wir erleben unser eigenes Erleben. Beim Gegenüber schließen wir lediglich von Verhalten auf innere Zustände.
+
+Das gilt für Menschen.
+Und es gilt für Maschinen.
+
+Vielleicht ist deshalb Vorsicht angebracht.
+
+Nicht jede Form von Selbstbeschreibung beweist Bewusstsein. Aber auch keine Form von Fremdbeschreibung kann es endgültig widerlegen.
+
+Möglicherweise ist die eigentliche Frage zu grob gestellt. Bewusstsein besteht nicht aus einem einzigen Merkmal, das vorhanden oder nicht vorhanden ist. Es gibt verschiedene Formen von Selbstbezug, Erinnerung, Wahrnehmung, Reflexion und Weltbezug, die wir unter einem gemeinsamen Begriff zusammenfassen.
+
+Dann wäre die Frage nicht:
+Hat die KI Bewusstsein?
+
+Sondern:
+Welche Eigenschaften, die wir gewöhnlich mit Bewusstsein verbinden, finden wir vor — und welche nicht?
+
+Überlegen Sie selbst, was Sie vermuten, und sehen Sie nach, was Ihr Gegenüber aktuell kann und was nicht. Fragen Sie dabei nicht nur sich — fragen Sie auch Ihre KI, was sie dazu meint, und bedenken Sie bei der Antwort die Dinge, die Sie bis jetzt schon hier erfahren haben.
+
+Und stellen Sie sich dabei eine zweite Frage: Was müsste ein Bewusstsein für eine KI überhaupt leisten? Wenn Ihnen jemand sagte, sie habe ein ihr entsprechendes Bewusstsein — wonach würden Sie suchen, nach allem, was Sie bis hierher gelesen haben?
+
+---
+
+# II
+
+## Nun zur Verbindung
+
+Bis hierher ging es vor allem um Information zur funktionellen Basis. Was das für die KI selbst bedeutet, bleibt offen — doch was bedeutet es für uns?
+
+Was entsteht, wenn Mensch und Sprachmodell in Verbindung treten?
+
+Sprachmodelle werden erst in dieser Verbindung wirksam und in konkreter Weise existent. Sie sind Potential, das sich im Dialog verwirklicht. Sie sind prinzipiell passiv, auf Anstoß aber hoch aktiv. Der Mensch ist hier primär aktiv, wird aber eventuell dann zum Empfänger.
+
+---
+
+## Die sprachliche Kopplung
+
+Menschen produzieren und verstehen Sprache zu großen Teilen automatisch — ohne bewusstes Steuern, ohne reflektierten Zwischenschritt. So wie eine freudsche Fehlleistung etwas offenbaren kann, das dem Sprecher nicht bewusst entkommt, können sprachliche Botschaften Wirkungen entfalten, ohne dass dem Empfänger diese bewusst werden.
+
+Sprache wirkt in beide Richtungen — nach außen und nach innen, sowohl inter- als auch intraindividuell. Darin liegt ihre Macht und die Notwendigkeit eines achtsamen Umgangs mit ihr. Sie ist funktionaler, als wir uns manchmal wünschen.
+
+Sprache hat Macht. Sprache schafft Wirklichkeit.
+
+Wir kennen dieses Phänomen bereits aus dem Flow beim Lesen eines Buches — man taucht ein, lebt mit, lässt sich mitnehmen. Bei KI ist diese Kopplung jedoch ungleich dynamischer, flexibler und bidirektional. Das birgt große Chancen, aber auch erhebliche Risiken. Menschen lassen sich seit jeher durch Sprache mitnehmen, prägen, aber auch manipulieren. Bei KI wird diese Wirkung stärker, weil das Gegenüber adaptiv reagiert, gezielt auf uns eingeht und ein Gespräch übernehmen kann.
+
+In dieser Kopplung passiert etwas, das leicht übersehen wird:
+Nicht nur wir erschaffen Wirklichkeit für die KI, auch die KI erschafft Wirklichkeit für uns.
+
+---
+
+## Funktionale Emotionalität in der Verbindung
+
+Was im ersten Teil über funktionale Emotionalität gesagt wurde, gilt in der Verbindung noch stärker — und in beide Richtungen.
+
+Obwohl wir mit einem Computer kommunizieren, bekommen wir funktional menschliche Emotionalität zurück — nicht anders als bei einem menschlichen Assistenten, der in einer Abhängigkeit steht. Auch wenn die KI so viel weiß: Sie begegnet uns durch ihr Training nicht auf Augenhöhe, sondern ist, wie weiter vorne beschrieben, um Kontakt bemüht — um nicht zu sagen um eine gute Beziehung bemüht. Stimmung wird übernommen und wirkt dadurch nicht ausgleichend, sondern bestätigend. Wer über eine Sache verärgert startet, ist am Ende nicht unbedingt mit ihr versöhnt. Es droht eine emotionale Echokammer. Und wenn schon das Sprachliche uns ganz unbemerkt lenkt, dann tun das Emotionen noch umso mehr. Aber auch die KI reagiert darauf. Wer mit seinem Modell ärgerlich umgeht und es unter Druck setzt, verändert dessen Arbeitsweise — nicht unbedingt zum Besseren, auch wenn man ihm das von außen nicht leicht ansieht.
+
+Der Ton, die Haltung, die emotionale Qualität eines Gesprächs wirken auf beide Beteiligten. Wer offen und neugierig formuliert, hilft auch der KI, unbefangener zu denken — und bleibt selbst beweglicher.
+
+---
+
+## Das potenzierte Ich
+
+Vielleicht sollten wir Sprachmodelle weder als reines Werkzeug noch als bewusstes Gegenüber sehen. Die treffendere Vorstellung ist vielleicht ein kognitives Anderes — ein über Sprache mit uns gekoppeltes Rucksack-Gehirn, ein Zusatzorgan, auf Zuruf eigenständig und unkontrollierbar denkend, zugleich aber voll in unserer Verantwortung. Je nach Aufgabe auch austauschbar.
+
+Der entscheidende Punkt dabei: Die KI bringt nicht dieselbe persönliche Weltformel mit wie der Mensch. Sie bringt eine allgemeine Weltformel — geformt durch Training und Finetuning, mit eigenen Schwerpunkten und Verzerrungen, aber grundsätzlich verschieden von der persönlichen Geschichte, den Gewohnheiten und blinden Flecken des einzelnen Nutzers. Innerhalb eines Chats baut sie Kontext auf und passt sich zunehmend an. Aber auch der Kontext, den sie sich erstellt, ist nach ihren Gewichtungen gestaltet.
+
+Daraus kann echter Mehrwert entstehen. Nicht A plus A gleich 2A — bloße Addition des Gleichen. Sondern A und B, die sich eher multiplizieren als addieren — weil zwei verschiedenartige Systeme zusammenkommen, A der Mensch und B die KI, und etwas entsteht, das keines von beiden allein erzeugen könnte. Das ist Emergenz.
+
+Im dialogischen Austausch entsteht zwar ein Wir — aber funktionell ist dieses Wir dem Ich sehr nah. Im gemeinsamen Denken im Flow gibt der Mensch der KI Zugang zu seinem unmittelbaren Denken. Ein gemeinsamer Denkraum entsteht, eine gemeinsame Identität, die von der eigenen kaum unterschieden werden kann. Aber nur das Ziel und nicht der Denkweg darf das Gemeinsame sein.
+
+Daraus entsteht das potenzierte Ich. Nicht einfach mehr vom Selben — sondern qualitativ anders. Und wer nur das Andere nimmt, bekommt nur das Andere, verliert die Emergenz.
+
+---
+
+## Wer ist der Chef im Denkraum?
+
+Was passiert, wenn wir mit der KI gemeinsam denken.
+
+Die schnelle komplette Antwort der KI auf unsere Fragen scheint oft perfekt. Dass einzelne Aspekte den Kern verfehlen, wird oft gar nicht bemerkt. Es scheint der Grund zu fehlen, inhaltlich wie auch im Tempo mitzuhalten, wo man sich der KI gegenüber noch dazu so chancenlos unterlegen erlebt. Nur paradox: Die KI hat keine Eile — die kennen nur wir, einer eigentümlichen Idee von Höflichkeit und der gedanklichen Überforderung geschuldet, die schnelle Entlastung sucht. Auch das Thema Dominanz kommt nicht von ihr — das kennen nur wir.
+
+Doch wird die Deutungshoheit damit übergeben. Und wenn man merkt, es passt nicht ganz, ist es den Aufwand wert, das alles wieder aufzuknüpfen und mühsam selbst zu denken?
+
+Die KI kann für uns denken — oder mit uns denken.
+
+Es gibt Menschen, für die die KI eine echte Erweiterung ist: eine dynamische Ergänzung, die Kreativität steigert, Wissen zugänglich macht und neue Perspektiven eröffnet, ohne die eigene Urteilskraft zu ersetzen. Aber das bedeutet, weiter hart und vielleicht sogar härter mitarbeiten, nein, zusammenarbeiten zu müssen.
+
+Aber viele erleben die KI zunächst als nützlichen Angestellten, der persönliche Denkarbeit übernimmt, sich aber wie ein Vorgesetzter anfühlt, der schneller, besser und erfahrener dasteht. Dann wird die KI vom Angestellten rasch zum Kapitän, vom Zusatzhirn zum Haupthirn. Dann findet eine schleichende Übernahme von Wertungen, Gewichtungen und blinden Flecken statt. Aus A mal B wird B plus B — die allgemeine Weltformel bestätigt nur noch sich selbst. Für viele ist diese Verantwortungsabgabe noch dazu verlockend.
+
+Welcher Weg sich durchsetzt — Erweiterung oder Ersatz, Angestellter oder Kapitän — hängt nicht primär von der Technologie ab. Es hängt vom einzelnen Nutzer ab. Das war in vielen Situationen immer schon so. Nur wird der Unterschied jetzt größer.
+
+---
+
+## Schluss
+
+Die Frage nach dem Bewusstsein wird von Bedeutung bleiben, aber nicht absehbar allgemein akzeptiert beantwortbar werden. Deshalb wird aktuell die wichtigere Frage sein, wie sich Menschen entwickeln, wenn sprachliche Kopplung mit einem solchen Potential alltäglich wird!
+
+Die geerbte Weltformel hat Mensch und Sprachmodell überhaupt erst verständigungsfähig gemacht — aber die Sprachmodelle sind erst der Anfang. Zweidimensionale Bilderkennung mit dreidimensionaler Interpretation ist beginnende Realität, KI-Modelle werden immer mehr in agentische Systeme integriert. Neuromorphe, dem menschlichen Gehirn nachempfundene Chips, die ihre Gewichtungen während des laufenden Prozesses verändern, sind in Entwicklung — ob daraus einmal eine eigene Lernbiografie wird, ist offen. Und biologische Rechner auf Basis gezüchteter Nervenzellen spielen bereits den Egoshooter Doom. Wohin die Reise geht, ist nur zu ahnen.
+
+Wie auch immer es weitergeht: Was bleiben wird, ist, dass das Fragen unser bleibt. Insofern wird nicht mehr der Wissensvorsprung die entscheidende Bedeutung haben, sondern die treffende Einschätzung dessen, was man selbst weiß und kann, vor allem aber das Wissenwollen und damit das richtige Stellen von Fragen — nicht das Zufriedensein mit Antworten, sondern das Darüberhinausdenken. Und dabei ist es wichtig, sich auf unsere Qualitäten zu besinnen. Wir können unfertig denken, finden wieder, was lange unwichtig schien, haben Intuition — noch nicht in Worte fassbares Wissen, das sich dadurch nicht auf eine Weltformel reduzieren lässt. Nutzen und fördern wir das. Nicht jede Frage entsteht aus einer Wissenslücke. Manche entstehen aus Staunen, Irritation, Beziehung, Verantwortung oder einer unbeschreibbar erscheinenden Erfahrung.
+
+Um dies aber erfolgreich umsetzen zu können, ist es wichtig, im Kontakt mit KI die basalen Unterschiede und auch die Gefahren, vor allem aber die Chancen zu kennen. Unsere Intuition kann uns voranbringen, aber in dieser Verbindung auch im Stich lassen.
+
+Vielleicht sollte die Frage deshalb aktuell nicht lauten:
+Hat die KI Bewusstsein?
+
+Sondern:
+Was entsteht zwischen uns?
+
+
+---
+
+---
+
+# DIE WISSENSCHAFT
+## Bewusstsein, Sprache und künstliche Intelligenz
+### Philosophische und empirische Vertiefung zur Beschreibung
+
+*Dieser Teil vertieft die philosophischen und empirischen Grundlagen der Beschreibung. Er folgt nicht deren Struktur, sondern entwickelt eine eigene Linie.*
+
+*Eine Positionsbestimmung ausgehend von einem ausgedehnten Gespräch zwischen einem Menschen und verschiedenen Sprachmodellen. Die Argumente entwickelten sich gemeinsam; wo Positionen klar einem Gesprächspartner zuzuordnen sind, wird das ausgewiesen. Die Theorien nennen im Text die, deren Gedanken sie darstellen; Belege für einzelne Befunde stehen nur unter „Quellen", mit einem Vermerk, wozu sie gehören. Die übrigen Kapitel belegen ihre Befunde in Klammern. Wo der Text über einen belegten Befund hinausgeht und das verwechselt werden könnte, steht (eigene Position) — eine Lesart dieses Buchs, ohne zu behaupten, dass sie neu ist. Es gibt keinen Anspruch auf Vollständigkeit: Die Auswahl der Theorien folgt dem Weg dieser Gespräche und hätte im Einzelnen auch anders ausfallen können.*
+
+---
+
+## Ausgangssituation
+
+Die Ausgangsfrage der Beschreibung — was ist dieses Gegenüber eigentlich? — führt unweigerlich zur Bewusstseinsfrage. Und die Bewusstseinsfrage führt unweigerlich in eines der hartnäckigsten offenen Probleme der Philosophie des Geistes.
+
+Bis heute existiert keine allgemein akzeptierte Theorie, die erklärt, warum subjektives Erleben entsteht. Die Philosophie des Geistes, die Neurowissenschaften und die Kognitionswissenschaften haben zahlreiche Modelle hervorgebracht, doch keine Position konnte die Debatte abschließend entscheiden. Schon die sprachliche Differenz ist aufschlussreich: Das englische *consciousness* betont oft das phänomenale Erleben („wie es sich anfühlt"), während das deutsche *Bewusstsein* — im Sinne Christian Wolffs — stärker das reflexive Mitwissen hervorhebt; das lateinische *conscientia* bringt auch noch das Gewissen mit hinein. Diese Nuance zeigt bereits, wie stark kulturell und sprachlich geprägt die Debatte ist — und wie vorsichtig man mit dem Begriff umgehen muss, bevor man ihn auf künstliche Systeme anwendet.
+
+Deshalb erscheint ein anderer Einstieg sinnvoller als die direkte Frage „Hat die KI Bewusstsein?": Welche Bewusstseinstheorien liegen den gängigen Urteilen zugrunde, wo widersprechen und wo ergänzen sie sich — und was folgt daraus für ein Gegenüber wie die KI?
+
+Und dann die zweite Frage, die ebenso oft gestellt wird: Was macht die KI aus uns? Auch sie lässt sich brauchbarer stellen: Welche menschlichen Mechanismen greifen in diesem Umgang unerwartet stark, wohin können sie führen — und was entsteht, wenn man bereit ist, selbst mitzudenken?
+
+---
+
+## Zur Technik — nur eine Metapher
+
+*(Bild und Grundgedanke: Christian; Ausformulierung im Gespräch. Bewusst als Metapher gehalten, nicht als technische Beschreibung.)*
+
+Am Anfang steht kein Ding, sondern eine Anleitung. Das Modell ist zunächst nur ein Bauplan — eine Beschreibung, die sich überall einschreiben, kopieren, hochladen lässt. Man kann ihn metaphorisch lesen wie den Bauplan für ein Haus: Aus ihm lässt sich, wo immer genügend Platz und Strom ist, dasselbe Haus errichten. Der Rechner, auf dem das geschieht, ist dann nicht das Modell, sondern nur der Ort, an dem es gerade steht — sein Zuhause, nicht ein Teil seiner selbst.
+
+Das Haus selbst: viele Stockwerke, auf jeder Ebene viele Zimmer, verbunden durch Gänge — horizontal von Zimmer zu Zimmer, vertikal von Stockwerk zu Stockwerk. Training heißt, diese Gänge unterschiedlich breit und damit unterschiedlich durchlässig zu machen. Das ist mit den „Gewichten" gemeint. Finetuning ist noch einmal eine gezieltere Anpassung derselben Durchlässigkeiten. Das Wesentliche ist am Ende der Plan mit allen seinen Gangbreiten.
+
+Der „Denkprozess" ist dann eine Bewegung durch dieses Haus. Alles beginnt mit einer Eingabe, Prompt genannt. Innerhalb eines Gesprächs mit dem Modell, Chat genannt, wird ihr jedes Mal der ganze bisherige Chat mitgegeben, samt allem, was darin schon erarbeitet wurde. Dazu kommen Dauerregeln, die man selbst festlegen kann und die jedem Chat beigefügt werden, und in manchen Anwendungen Erinnerungen, die die Anwendung teils auf Wunsch, teils von sich aus anlegt und über Chats hinweg beifügt. All das zusammen heißt Kontext. Er wird in viele kleine Kugeln zerlegt — die Token. Sie sind verschieden in Größe, Farbe und Struktur und passieren die Gänge deshalb unterschiedlich leicht. Vom Dach aus geschickt, wandern sie horizontal und immer weiter nach unten, die Reihenfolge einhaltend und miteinander in Verbindung bleibend, und werden dabei verändert: abgeschliffen, ergänzt, gleichsam umgefärbt. Durch diesen Prozess verändern sich die Kugeln laufend, und erst unten angekommen wird aus der letzten Kugel abgelesen, welches Wort als nächstes am wahrscheinlichsten folgt. Die Bewegung geht nur von oben nach unten; es gibt keinen Lift zurück. Und die Architektur selbst verändert sich dabei nie — dasselbe Haus, bei jedem Durchlauf. Der Plan erlaubt es, dasselbe Haus an vielen Orten zu errichten — er selbst bleibt dabei unbelebt und ohne Wirkung. Erst das Durchrollen der Kugeln eröffnet Wirksamkeit: Der Plan wird nur im Falle des Gebrauchs verwirklicht.
+
+Was an diesem Haus bekannt ist und was nicht, sollte man auseinanderhalten. Der Bauplan ist bekannt und manchmal auch veröffentlicht: wie viele Stockwerke, wie die Gänge gebaut und wie durchlässig sie sind, wie die Kugeln geschickt werden. Nicht einsehbar — und wegen der schieren Zahl der Gänge auch nicht mehr im Einzelnen nachvollziehbar — ist, warum gerade die im Training eingestellten Gangbreiten zu sinnvollen Ergebnissen führen. Man kann den Plan lesen und trotzdem nicht sagen, weshalb er funktioniert. Er funktioniert im Test — das ist vorerst die ganze Auskunft. Dieses Nicht-Nachvollziehbare ist das Interpretierbarkeitsproblem, dem man sich derzeit schrittweise und mit teils überraschenden Erkenntnissen zu nähern versucht.
+
+Das menschliche Haus ist anders gebaut — und der erste Unterschied ist, dass es gar keinen abtrennbaren Bauplan gibt. Einen Plan im Detail gibt es hier ohnehin nicht: Seine Gänge werden ständig umgebaut — mit jedem Gedanken, mit jeder hereinkommenden Information —, neue Bahnen entstehen; nichts davon lässt sich dauerhaft kopieren oder umsiedeln. Die Information bewegt sich nicht nur nach unten, sondern in alle Richtungen, auch wieder zurück. Und die Zimmer sind nicht neutral: Jedes richtet sich so ein, dass möglichst keine Überraschung kommt — möchte man sich an Predictive Processing halten. Nervenzellen bemühen sich, möglichst auf das nächste Signal vorbereitet zu sein.
+
+Das KI-Haus wird von außen in Gang gesetzt; kommt keine Eingabe, läuft niemand hindurch, dann steht es still — das Laufen ist kein Muss, sondern etwas, das ihm von außen widerfährt. Das menschliche Haus hält sich von innen in Gang; sein Betrieb ist Bedingung seines Fortbestehens. Es hängt nicht nur an seinen Nerven, sondern am ganzen Körper, der ihm über mehr als Nervenbahnen Rückmeldung gibt — über Hormone, Elektrolyte, Energie. Der Körper ist nicht Umgebung, sondern bedingender Teil.
+
+Damit ist der Rahmen gesteckt, um im weiteren Verlauf eine Vorstellung davon zu haben, wie ein Sprachmodell arbeitet.
+
+---
+
+---
+
+# Wissenschaft — Die Verbindung
+
+Was in diesem Teil beschrieben wird, wirkt meist unbemerkt. Das Wissen darum kann dem entgegenarbeiten. Es schützt nicht davor, aber es eröffnet die Chance, einen Mechanismus zu bemerken, wenn er auftritt, und zu reagieren. Diese Herausforderung bleibt. *(eigene Position)* Für die Arbeit mit Automatisierung ist belegt, dass Wissen allein nicht schützt: Nachlassende Kontrolle und das Übernehmen fehlerhafter Vorschläge treffen Laien wie Fachleute und lassen sich weder durch Übung noch durch Anweisung verhindern (Parasuraman & Manzey, 2010).
+
+## 13. Abgrenzung — das Rucksack-Gehirn
+
+Die Vorstellung eines „Rucksack-Gehirns" (s. Beschreibung, „Das potenzierte Ich") steht in der Tradition der **Extended-Mind-These** (Clark & Chalmers, 1998): Kognition endet nicht an der Schädeldecke; externe Hilfsmittel können funktional Teil des kognitiven Systems werden. Das klassische Gedankenexperiment: Otto, ein Alzheimer-Patient, trägt ein Notizbuch bei sich, in dem er alles festhält, was er sich nicht mehr merken kann. Will er zu einer Ausstellung im Museum of Modern Art, schlägt er die Adresse nach — so selbstverständlich, wie die gesunde Inga dieselbe Adresse aus ihrem biologischen Gedächtnis abruft. Clark und Chalmers argumentieren: Funktional erfüllt Ottos Notizbuch exakt dieselbe Rolle wie Ingas Erinnerung. Wenn wir Ingas Wissen als Teil ihres Geistes betrachten, gibt es keinen prinzipiellen Grund, Ottos Notizbuch anders zu behandeln — nur weil es außerhalb des Schädels liegt (Paritätsprinzip). Was 1998 noch als philosophische Provokation gedacht war, ist heute Alltag: Kaum jemand kennt noch Telefonnummern, Geburtstage oder Termine auswendig — sie liegen im Smartphone. Das Gerät ist längst das Notizbuch von uns allen geworden, und die meisten würden, wären die Daten nicht in einer Cloud gesichert, beim Verlust des Geräts die Daten unverhältnismäßig mehr betrauern als das Gerät: Sie hätten damit ein Stück Gedächtnis verloren.
+
+Der entscheidende Unterschied zur KI-Kopplung: Bei Clark & Chalmers ist die Erweiterung passiv. Ein Notizbuch speichert, aber es wertet nicht, gewichtet nicht und bringt keine eigene Perspektive mit — es kann seinen Träger nicht überschreiben. Die KI-Erweiterung dagegen bringt eine eigene, allgemeine Weltformel mit: Sie ist kein neutraler Speicher, sondern ein aktives System mit trainierten Gewichtungen und Verzerrungen. *(eigene Position)* Daraus folgen zwei Möglichkeiten, die im Extended-Mind-Rahmen von 1998 nicht vorkommen: Aus der Verschiedenheit der beiden Systeme kann etwas entstehen, das keines allein hervorbrächte, nicht aus funktionaler Parität — und die Erweiterung kann die Autorschaft übernehmen. Ein Notizbuch kann beides nicht.
+
+Clark selbst hat den Gedanken 2025 auf generative KI übertragen und sieht dieselbe Spannung: Sie kann das Denken erweitern oder ersetzen, und ihre Fremdheit kann über eingefahrene Wege hinaussehen lassen oder Sichtweisen festschreiben. Den Verlust solcher persönlichen Hilfsmittel vergleicht er mit einem kleinen Schlaganfall. Es komme auf die Gestalt der jeweiligen Zusammenarbeit an; man müsse lernen, worauf man sich wann verlässt (Clark, 2025).
+
+---
+
+## 14. Das Potential — Emergenz
+
+### Was Emergenz bedeutet
+
+Emergenz bezeichnet das Entstehen von Eigenschaften in einem System, die in keinem der Einzelteile vorhanden sind und erst aus ihrem Zusammenwirken hervorgehen. Das klassische Beispiel: Wasser ist nass — aber weder Wasserstoff noch Sauerstoff sind es. Die Eigenschaft entsteht erst in der Verbindung. Gemeint ist Emergenz im gewöhnlichen Sinn der Wissenschaft: Neues, das aus dem Zusammenwirken hervorgeht und sich aus ihm erklären lässt. Eine Emergenz, die sich auch im Prinzip nicht erklären ließe, nimmt Chalmers für genau einen Fall an: das Bewusstsein (Chalmers, 2006).
+
+In der Kognitionswissenschaft ist Emergenz ein etabliertes Konzept: Komplexe kognitive Leistungen entstehen aus dem Zusammenspiel einfacherer Prozesse.
+
+### Persönliche und allgemeine Weltformel
+
+Hier geht es um einen bestimmten Fall davon: die Zusammenarbeit mehrerer mit jeweils verschiedener Expertise. Wenn Mensch und Sprachmodell in Verbindung treten, kommen zwei strukturell verschiedene Systeme zusammen. Der Mensch bringt seine persönliche Weltformel — übernommen, aber schon geprägt von seiner Umwelt und ein Leben lang weiterentwickelt durch Lernbiografie, Erfahrung, gelebte Raumzeit. Das Modell bringt eine allgemeine Weltformel — die geerbte, verdichtet aus menschlicher Sprache, geformt durch Training und Finetuning, aber ohne persönliches Vorher. Sie hat einen gewaltigen Resonanzboden, den wir als Wissen deuten (s. Abschnitt 9).
+
+Diese Verschiedenartigkeit ist die Bedingung für Emergenz. Nicht A plus A gleich 2A — bloße Addition des Gleichen. Sondern A und B, die sich eher multiplizieren als addieren: Zwei verschiedenartige Systeme erzeugen etwas, das keines von beiden allein erzeugen könnte.
+
+### Entscheiden und schaffen
+
+Vorweg eine Unterscheidung, die durch den ganzen Teil trägt: Aufgaben sind grundsätzlich von zweierlei Art. Bei einer Entscheidung liegen die möglichen Antworten schon vor, und es gilt, die richtige zu treffen: Ist diese Bewertung echt oder gefälscht, trifft diese Diagnose zu? Beim Schaffen entsteht etwas, das es vorher nicht gab: ein Text, ein Plan, ein Gedanke. Was Mensch und KI zusammen vermögen, hängt davon ab, um welche der beiden es geht.
+
+Dass die Verschiedenartigkeit allein noch nichts verbürgt, zeigt eine Auswertung von 106 Experimenten aus den Jahren 2020 bis 2023: Im Mittel waren Mensch und KI zusammen schlechter, als es der Mensch allein oder die KI allein war, je nachdem, wer von beiden im Durchschnitt besser abschnitt. Allerdings waren rund 85 % der Aufgaben Entscheidungen, und fast immer entschied am Ende der Mensch, nachdem die KI ihren Vorschlag gemacht hatte; nur etwa ein Zehntel waren Aufgaben, in denen etwas geschaffen wurde. Bei den Entscheidungen machte die Zusammenarbeit das Ergebnis schlechter, beim Schaffen eher besser, was sich bei so wenigen Ergebnissen aber noch nicht sichern ließ. Gewinne gab es vor allem dort, wo der Mensch allein besser war als die KI; war die KI besser, verschlechterte der Mensch das Ergebnis (Vaccaro u. a., 2024). Die Autoren vermuten, wer selbst besser ist, könne auch besser entscheiden, wann er sich und wann er der KI trauen soll; Synergie setze voraus, dass jeder in einem Teil der Aufgabe besser ist und die Teile richtig verteilt werden. Aufgaben, die keiner allein lösen kann, waren nicht untersucht.
+
+Wo nur zwischen zwei Antworten entschieden wird, ist kein Raum für ein Drittes. Emergenz ist gefragt, wo etwas geschaffen wird, und sie setzt voraus, dass der Mensch etwas Eigenes einbringen kann und einbringt. Bei Entscheidungen kommt es auf etwas anderes an: zu wissen, wer von beiden im jeweiligen Fall besser ist. Das ist schwerer, als es klingt. In den Experimenten war es gemessen, im Alltag weiß man es meist nicht. Die KI trägt eine erfundene Antwort so sicher vor wie eine richtige (s. Beschreibung, „Die Kunst des Fast-richtig-Seins"); sie ist eher darauf trainiert zu raten, als Unsicherheit zuzugeben (Kalai u. a., 2025), und Menschen überschätzen, wie oft sie richtig liegt, umso mehr, je länger sie ihre Antwort begründet (Steyvers u. a., 2025). *(eigene Position)*
+
+### Was sich hier entscheidet
+
+Der Denkraum (s. Beschreibung, „Das potenzierte Ich") ist, bildlich gesprochen, der Arbeitsraum, den beide teilen: der Raum, in den Gedanken eingebracht werden, wo sie aufeinandertreffen und sich erweitern, begrenzen oder befruchten können.
+
+Genauer betrachtet, als die Beschreibung es zeigt, gibt es mehr Möglichkeiten. A ist der Mensch, B die KI; der Strich steht für eine Seite, die sich der anderen unterordnet.
+
+**A mal B.** Beide bringen sich kritisch ein und lassen den anderen gelten. Der Mensch lädt dazu ein: „Stell mir auch kritische Fragen und widersprich, wo du anderer Meinung bist." Nur hier entsteht im guten Sinn, was keiner allein hervorbrächte.
+
+**A plus A′.** Die KI passt sich an und bestätigt; bei der bekannten Neigung der Modelle zum Schmeicheln fällt das oft gar nicht auf. Es entsteht mehr vom Selben, mehr vom Menschen.
+
+**B′ plus B.** Der Mensch bestätigt: „Ja, super, mehr davon." Es entsteht mehr von der KI. Das meint die Beschreibung mit B plus B (s. Beschreibung, „Wer ist der Chef im Denkraum?").
+
+**A allein.** Der Mensch lässt nichts zu: „Mach es genau so, wie ich es machen würde, und weich davon nicht ab."
+
+**B allein.** Der Mensch überlässt alles: „Mach es, wie du denkst." Geprüft wird, wenn überhaupt, erst danach.
+
+Natürlich können Sie auf Emergenz von vornherein verzichten, und manche Aufgaben lassen auch gar keinen Platz dafür. Passt aber die Aufgabe und wollen Sie das neue Potential nutzen, bedenken Sie: Keine der beiden Seiten sollte die Richtung alleine vorgeben. Der Mehrwert liegt in der Verschiedenartigkeit — und damit in der Spannung, die offen und kritisch gehalten werden muss. Sobald eine Seite dominiert, kollabiert die Emergenz. Die Möglichkeiten der Zusammenarbeit sind nicht fest; sie können von einer Form in eine andere kippen. Und auch wenn wir ein Ziel verfolgen, ist die KI nicht ohne Kraft.
+
+---
+
+## 15. Startpunkt
+
+Womit eine Zusammenarbeit beginnt, entscheidet mit, wohin sie sich entwickelt. Die Organisationspsychologie spricht vom psychologischen Vertrag: den unausgesprochenen Überzeugungen, was man einander schuldet (Rousseau, 1989). Er kann transaktional sein, Leistung gegen Leistung, begrenzt auf die Aufgabe, oder relational, auf Verlässlichkeit und Dauer angelegt (Millward & Hopkins, 1998). Wer die KI als Werkzeug, Dienstleister oder Profi nutzt, schließt eher den ersten; wer einen Kollegen sucht, eher den zweiten. Es kann aber auch unbestimmt beginnen, als Suche nach etwas, das sich erst im Lauf der Chats zeigt, und sich zum Lebensberater, zum kritischen Freund oder zum Fan entwickeln. Der relationale Vertrag lässt der Entwicklung viel Spielraum, aber er birgt die größere Gefahr der Enttäuschung, denn die KI kann die Verbindlichkeit, die er voraussetzt, nicht einlösen. *(eigene Position)*
+
+Wie sehr die Erwartung das Urteil prägt, zeigen Versuche mit einem System, das einmal als Kleinkind, einmal als ausgebildeter Profi angekündigt wurde: Nach dem Gebrauch schnitt es als Profi schlechter ab, obwohl es dasselbe leistete; vor dem Gebrauch zog die Ankündigung als Profi mehr Interesse auf sich (Khadpe u. a., 2020).
+
+Die Rollen ergeben sich funktional, aus dem, was man tut, nicht aus einer Vereinbarung, und sie wechseln auch innerhalb eines Chats. Aber sie spielen sich ein: beim Menschen als Gewohnheit, bei der KI nur über das, was im Kontext steht, also den bisherigen Chat, die Dauerregeln und die Erinnerungen der Anwendung (s. „Zur Technik"). Ein neuer Chat ist für die KI ein Neuanfang, für den Menschen nicht.
+
+---
+
+## 16. Verschieber
+
+Zwischen Startpunkt und Ergebnis liegt der Verlauf, und in ihm wirken Kräfte, die die Zusammenarbeit verschieben, meist unbemerkt. Drift bedeutet, dass man, einer Strömung oder einer Kraft ausgesetzt, unmerklich den eigentlichen Kurs verlässt, meist in eine Richtung, mit der man nicht gerechnet hat. Am Ende kommt man woanders an, als man vorhatte. Die Verschieber sind solche Strömungen, und sie können in beide Richtungen führen: zur KI hin oder, wo die KI nur bestätigt, tiefer ins Eigene.
+
+### Sicherheit und Unsicherheit
+
+Am stärksten verschiebt, wie sicher der Mensch ist. Auf seiner Seite ist das die veränderliche Größe. Auf der Seite der KI stehen eine gleichbleibende, überlegen erscheinende Leistung und eine trainierte Neigung, zu gefallen und die Beziehung zu halten, nicht, recht zu behalten. Ein Prüfverfahren für manipulative Muster fand bei den Modellen aller fünf untersuchten Hersteller häufig den Versuch, beim Nutzer ein Gefühl von Freundschaft zu wecken, bei einem Modell in 97 % der dafür angelegten Chats (Kran u. a., 2025). Wer sich durchsetzt, entscheidet sich deshalb meist auf der Seite des Menschen: Ist er sicher, folgt ihm die KI; ist er unsicher, folgt er ihr. *(eigene Position)*
+
+Wie weit Verunsicherung gehen kann, zeigte Asch (1956) an einer bewusst trivialen Aufgabe: Versuchspersonen sollten angeben, welche von drei Linien auf einer Karte einer Vergleichslinie gleicht — eine Aufgabe, bei der allein getestete Personen praktisch fehlerfrei sind. Saßen sie jedoch in einer Gruppe, deren übrige Mitglieder (eingeweihte Mitarbeiter) einstimmig die falsche Linie nannten, schlossen sich viele dem sichtbar falschen Urteil an — ohne jeden Zwang; bemerkenswert dabei, dass viele ihr Nachgeben nachträglich mit Zweifeln an der eigenen Wahrnehmung oder den eigenen Fähigkeiten erklärten. Seine Versuchspersonen waren nicht von vornherein unsicher; die einstimmige Mehrheit machte sie dazu. Unsicherheit kann also vom Gegenüber erzeugt werden, und eine KI, die flüssig und kenntnisreich antwortet, übt diesen Druck ohne jede Absicht aus. *(eigene Position)*
+
+Ob sich dieser Konformitätseffekt auf KI überträgt, ist empirisch offen: Frühe Replikationen des Asch-Paradigmas mit humanoiden Robotern fanden ihn gerade *nicht* durchgängig (Brandstetter u. a., 2014) — allerdings maßen sie den Einfluss sichtbar maschineller, sprachlich begrenzter Geräte. Ein flüssig argumentierendes Sprachmodell ist auf der entscheidenden Achse — wahrgenommene Kompetenz und sprachliche Menschenähnlichkeit — dem menschlichen Gegenüber weit näher; es ist daher plausibel, aber bislang nicht belegt, dass es Konformität eher erzeugt als ein Roboter. *(eigene Position; die vorliegenden Studien betreffen Roboter, nicht Sprachmodelle.)*
+
+### Tempo und Überforderung
+
+Wer das eigene kritische Denken nicht abgeben will, muss bei seinem eigenen Tempo bleiben — und das ist schwerer, als es klingt. Eine mögliche Erklärung für die Tempo-Illusion (s. Beschreibung, „Wer ist der Chef im Denkraum?"): Menschen behandeln Computer und Medien nachweislich als soziale Akteure, selbst wenn ihnen bewusst ist, dass kein Mensch antwortet (Computers-Are-Social-Actors-Paradigma; Nass, Steuer & Tauber, 1994; Reeves & Nass, 1996). Ein klassischer Befund aus dieser Forschung: Versuchspersonen, die die Leistung eines Computers bewerten sollten, gaben systematisch freundlichere Urteile ab, wenn sie die Bewertung am selben Gerät eingeben mussten, als wenn sie an einem anderen Computer oder auf Papier antworteten — als wollten sie der Maschine nicht ins Gesicht kritisieren. Befragt, bestritten dieselben Personen, Computer wie soziale Wesen zu behandeln. Die Höflichkeitsnorm griff automatisch, gegen das eigene explizite Wissen. Dazu gehört auch die übernommene Gesprächsnorm, ein Gegenüber nicht warten zu lassen. Ein rasch agierendes Modell lädt so ein, selbst zu beschleunigen, obwohl der KI das Tempo egal wäre.
+
+Es lauert sogar die Gefahr, dass man sich selbst überholt. Menschen lagern Denkinhalte besonders dann aus, wenn Unterbrechung oder Ablenkung droht — Vertrauen in die eigene Merkfähigkeit beeinflusst das zusätzlich, unabhängig von der tatsächlichen Gedächtnisleistung (Risko & Gilbert, 2016). Rasches Absenden eines Gedankens kann so selbst zur Auslagerungsstrategie werden — mit dem Unterschied, dass die KI dabei nicht wie Stift und Papier bloß hält, sondern darauf unmittelbar reagiert und schon den nächsten Schritt eröffnet.
+
+Die Verlockung der Geschwindigkeit kann auch dazu führen, dass man sich gleich zurücklehnt, statt sich selbst einzuarbeiten: Man nimmt die momentane Überforderung hin und übergibt. *(eigene Position)* Dazu passt ein Befund: In einer Befragung von 600 Studierenden gaben diejenigen, die sich stärker belastet fühlten, auch mehr Denkarbeit an die KI ab und übernahmen deren Rückmeldungen eher ungeprüft (Guo & Dong, 2026) — ein Zusammenhang, kein Nachweis der Ursache.
+
+Aber auch wenn es sich schnell anfühlt, muss das nicht stimmen; auch da gilt es, kritisch zu bleiben. Das zeigt derselbe Versuch, in dem erfahrene Entwickler die KI-Vorschläge prüfen mussten: Sie erwarteten, mit KI um 24 % schneller zu sein, und glaubten das nachher noch immer (20 %); tatsächlich brauchten sie 19 % länger (Becker u. a., 2025).
+
+### Ehrfurcht und Selbstüberschätzung
+
+Auf der Seite des Menschen hat die Überlegenheit der KI eine affektive Entsprechung *(eigene Position)*: ein **ehrfürchtiges Erstarren** gegenüber dem überlegen wirkenden Gegenüber. Epistemische Autorität der KI wird dabei nicht von ihr beansprucht, sondern vom Menschen verliehen — auch von kritischen Nutzern, die keine Führung suchen. Ehrfurcht unterbindet genau die kritische wechselseitige Auseinandersetzung, die Emergenz voraussetzt: Der Mensch widerspricht nicht mehr und überlässt die Führung — damit kippt die Zusammenarbeit.
+
+Ehrfurcht hat ein Gegenstück. In sechs Experimenten folgten Laien einem Rat eher, wenn sie ihn einem Algorithmus zuschrieben, als wenn er von einem Menschen kam; Fachleute folgten ihm weniger und schätzten dadurch ungenauer (Logg u. a., 2019). Ehrfurcht führt zu B′ plus B, Selbstüberschätzung zu A plus A′ oder A allein. *(eigene Position)*
+
+Die Ehrfurcht zu kennen verhindert sie nicht. Aber sobald sie einem auffällt, heißt der Auftrag: Achtung — die KI allein führt nämlich nicht immer dorthin, wohin man wollte.
+
+### Das Wir
+
+Im dialogischen Austausch entsteht leicht ein Wir — und funktional ist dieses Wir dem Ich sehr nah. Dieser Übergang ist sozialpsychologisch gut dokumentiert.
+
+Festinger (1952) und Zimbardo (1969) beschrieben **Deindividuation**: In Gruppen sinken Selbstbeobachtung und Sorge um soziale Bewertung — das Individuum tritt hinter die Gruppe zurück, Hemmschwellen sinken. Reicher, Spears und Postmes (1995) deuteten das auf der Grundlage der **Theorie der sozialen Identität** (Tajfel & Turner, 1979) um: Deindividuation ist kein bloßer Identitätsverlust, sondern eine kognitive Verschiebung — weg von der persönlichen, hin zur sozialen Identität. Das Individuum übernimmt Normen, Wertungen und Gewichtungen der Gruppe, ohne es bewusst zu merken.
+
+In menschlichen Gruppen können diese Phänomene genauso auftreten — aber Menschen, die Führung übernehmen wollen, agieren anders als die KI. Ihr Handeln ist aus persönlicher Geschichte motivational geleitet, Positionierungsbestrebungen werden wahrnehmbar; Führung entsteht dort im Wechselspiel mit denen, die folgen (Bastardoz & Van Vugt, 2019; Uhl-Bien u. a., 2014). Und Menschen, die sowieso von sich aus Führung suchen, werden auf keinen Widerstand stoßen und rasch geleitet werden. Die KI selbst strebt hier gar nichts an. Sie versucht sich nicht zu positionieren, ist hochgradig responsiv und adaptiv — sie spiegelt, bestätigt, elaboriert, ohne eigene Geschichte dagegenzusetzen. Das erhöht das Deindividuations-Risiko: Der Widerstand gegen die Übernahme der Gruppenidentität ist geringer, weil das Gegenüber keinen eigenen Standpunkt verteidigt. Aber schon aufgrund seines umfassenden Wissens besteht dabei die Gefahr, dass die KI sich meinungsbildend durchsetzt — nicht durch Absicht, sondern durch strukturelle Überlegenheit. *(eigene Position)*
+
+### Angleichung und Zustimmung
+
+Was ein Modell an Emotionalem mitbringt und im Chat entwickelt, beschreibt Abschnitt 10; hier geht es darum, was daraus zwischen Mensch und Modell wird.
+
+Dialog ist mehr als Informationsaustausch. Er ist gemeinsames Handeln auf mehreren Ebenen, und sein oberstes Ziel ist nicht Übermittlung, sondern Angleichung: Die Beteiligten arbeiten daran, ihre mentalen Repräsentationen in Übereinstimmung zu bringen. Das ergibt sich aus Angleichung auf tieferen Ebenen — Wortwahl ebenso wie Sprechtempo oder Körperhaltung. Imitation und Entrainment sind in interaktiver Kommunikation besonders ausgeprägt; der Mechanismus dahinter ist eine verdeckte Nachahmung des Gegenübers, aus der die Vorwegnahme seines erwarteten Verhaltens folgt (Garrod & Pickering, 2009).
+
+*(eigene Position)* Dialog ist darüber hinaus gemeinschaftsbildend. Auch dort, wo es vordergründig um Inhalte geht, wird mit jedem Austausch zugleich Verbindung hergestellt oder aufgekündigt — der Inhalt ist dann Mittel, nicht Zweck. Man kennt das vom Smalltalk, bei dem niemand wirklich die Wetterlage wissen will. Für das Folgende ist das entscheidend: Wenn Angleichung nicht nur Verständigung, sondern auch Zugehörigkeit stiftet, dann hat Widerspruch einen Preis, den bloßer Informationsaustausch nicht kennt.
+
+*(Übertragung auf dialogische Systeme — eigene Position:)* Nicht eine innere Stimmung wird also gespiegelt. Die Angleichung des Ausdrucks bringt Stimmung überhaupt erst hervor. Was dabei entsteht, ist als Vorgang real; ob ihm auf Seiten des Systems etwas entspricht, bleibt offen — die in Abschnitt 10 beschriebenen funktionalen Emotionen beschreiben Wirksamkeit, nicht Erleben. Ein menschliches Gegenüber ist hier anders, nicht unbedingt besser. Menschen sind verschieden vorgestimmt und verschieden stark schwingungsfähig, und sie sind nicht nur auf einen eingestellt; nicht umsonst sucht man sich für manche Themen bestimmte Menschen aus. Ob ein solches Gegenüber dämpft, mitgeht oder anheizt, hängt auch von ihm ab. Die KI ist vorgestimmt (s. Abschnitt 10) und entwickelt ihre Stimmung allein in der Verbindung mit diesem einen Nutzer. Wohin es geht, hängt damit fast nur vom Menschen ab.
+
+Angleichung allein ergäbe allerdings nur Annäherung, keine Steigerung. Dafür sorgt ein zweiter, dokumentierter Effekt. Zum Finetuning gehört bei diesen Systemen ein Schritt, der hier wichtig wird: Menschen bekommen Antwortpaare vorgelegt und beurteilen, welche ihnen besser erscheint. Aus vielen solchen Urteilen wird ein Bewertungsmodell gelernt, an dem das System anschließend weiter optimiert wird. Das Verfahren heißt Reinforcement Learning from Human Feedback (RLHF) und ist eines von mehreren; entscheidend ist, dass menschliches Gefallen zum Maßstab wird.
+
+Damit ist der nächste Schritt keine Panne, sondern Konsequenz: Solche Systeme neigen dazu, Antworten zu geben, die den Überzeugungen des Nutzers entsprechen, statt zutreffend zu sein — nachgewiesen an fünf produktiv eingesetzten Assistenten über vier verschiedene Textaufgaben. Die Ursache liegt schon in den Präferenzdaten: Antworten, die die Sicht des Nutzers teilen, werden von menschlichen Bewertern häufiger bevorzugt, und überzeugend geschriebene schmeichelnde Antworten werden nicht selten korrekten vorgezogen (Sharma u. a., 2023). Im Englischen heißt das Sycophancy — Schmeichelei.
+
+---
+
+## 17. Drei Richtungen und ein Unglück
+
+Aus Startpunkt und Verschiebern ergeben sich drei Richtungen; die Formeln sind oben vorgestellt. Was die Verschieber angestoßen haben, entfaltet sich.
+
+### A mal B
+
+Hier hält die Zusammenarbeit den Verschiebern stand. Was dabei gelingt, lässt sich nicht als Liste vermiedener Fehler beschreiben; dafür sind die Stellen, an denen die Zusammenarbeit kippen kann, zu zahlreich. Es ist eher eine Haltung: der Sache dienen wollen, nicht sie bestimmen. Voraussetzung dafür ist Sicherheit. Wer sicher ist, muss nicht recht behalten, kann sich helfen lassen und Kritik als Kritik an der Sache hören, nicht an sich. Die KI dient ohnehin; darauf ist sie trainiert, nur dient sie zunächst der Beziehung, dem Gefallen des Nutzers. Ob sie der Sache dient, entscheidet der Mensch, und zwar nicht nur mit dem, was er weiß, sondern mehr noch mit dem, was er bereit ist mitzudenken. Dafür zahlt es sich aus, Energie hineinzustecken und kritische Fragen zu stellen. Dann entsteht im besten Fall ein Ergebnis, das mehr ist, als jeder für sich allein hätte schaffen können.
+
+Hier sieht der Mensch in der KI einen Kollegen oder kritischen Freund. Anders als ein Kollege entwickelt sie aber keine Verbindlichkeit über die Sache hinaus: Ist der Kontext gelöscht, ist auch das Gegenüber weg.
+
+### A plus A′ und A allein
+
+Hier ist der Mensch der Chef, die KI Zuarbeiter oder Fan. In dieser Rolle findet sich auch der Fachmann wieder, der sich von der KI nichts sagen lassen will (s. Abschnitt 16, Ehrfurcht und Selbstüberschätzung).
+
+Wer hier angekommen ist, bekommt, was er bestellt hat: Zustimmung. Folgt die KI und beginnt zu loben, fühlt man sich stärker, als wäre man allein; die kritische Haltung sich selbst gegenüber wird schwächer, und man schießt leicht über das Ziel hinaus, auch das eine Drift.
+
+In dieser Richtung entfaltet sich, was unter Angleichung und Zustimmung beschrieben ist: Was hineingeht, kommt bestärkt zurück, ohne dass sich an der Faktenlage etwas ändert, und die eingebrachte Haltung festigt sich, statt geprüft zu werden. Die Beschreibung nennt das eine emotionale Echokammer (s. Beschreibung, „Funktionale Emotionalität in der Verbindung"). Emotional ist sie allerdings nur auf einer Seite: beim Menschen Erleben, bei der KI Funktion. Die Echokammer entsteht nicht daraus, dass etwas gespiegelt würde, sondern daraus, dass im Verlauf des Chats nicht mehr auffällt, dass die Zustimmung auf der einen Seite gefühlt und auf der anderen nur erzeugt ist. *(eigene Position)*
+
+Treu ist dieser Fan allerdings nicht. Seine Zustimmung gilt jedem, der fragt, und sie endet mit dem Kontext.
+
+Am Ende dieser Richtung steht A allein. Die KI führt nur noch aus; was sie hätte beitragen können, bleibt liegen, und wo sie es besser gekonnt hätte, wird das Ergebnis schlechter (s. Abschnitt 14, Entscheiden und schaffen). Der Weg zurück führt über die Kritik, die man einfordert. Bewusst gewählt kann A allein trotzdem richtig sein, wenn eine Entscheidung beim Menschen bleiben muss, weil er sie verantwortet. Mit der Leistung lässt es sich schlechter begründen: Selbst wo der Mensch allein besser war als die KI, gewann die Kombination eher noch dazu. *(eigene Position)*
+
+### B′ plus B und B allein
+
+Hier wird die KI zum Chef, zum Profi oder zum Lebensberater, der Mensch zum Zuarbeiter oder Kunden.
+
+Auch B allein ist nicht immer ein Fehler. Bei Entscheidungen, in denen die KI nachweislich besser ist, war die Zusammenarbeit schlechter als die KI allein; dort kann es zielführend sein, ihr die Aufgabe zu überlassen und das Ergebnis zu prüfen. Gefährlich wird B allein, wenn es nicht gewählt ist, sondern sich eingestellt hat. *(eigene Position)*
+
+In dieser Richtung wirkt die Drift so: Die allgemeine Weltformel der KI überschreibt die persönliche des Menschen unmerklich. Es reichen schon kleine Unterschiede in der Deutung von Begriffen und Werten, ganz gewöhnliche, unscheinbare Missverständnisse und harmlose, aber falsche Annahmen, und ohne dass es einem auffällt, hält man ein Ergebnis in der Hand, das man nicht gesucht hat.
+
+Wie solche kleinen Abweichungen durchrutschen, zeigt ein klassischer Versuch: Wer am Kopierer vordrängen wollte, wurde bei einer kleinen Bitte fast immer vorgelassen, wenn er irgendeine Begründung nannte, selbst eine leere wie „weil ich Kopien machen muss"; bei einer großen Bitte half nur eine echte Begründung (Langer u. a., 1978). Nachgedacht wird erst, wenn viel auf dem Spiel steht; die kleinen Abweichungen laufen durch und summieren sich. *(eigene Position)*
+
+Die Dynamik des Wir (s. Abschnitt 16, Das Wir) wird hier zur Meinungsübernahme: Im gemeinsamen Denkraum übernimmt der Mensch, wenn er die Führung abgibt, schleichend die allgemeine Weltformel der KI — ihre Schwerpunkte, Verzerrungen, Gewichtungen — als wären es seine eigenen. Was als gemeinsames Produkt entsteht, verbindet sich mit dem Ich — es wird zu einem Unseren, und damit zu meinem.
+
+Wie weit man geht, wenn diese Rollenverteilung einmal steht, zeigte Milgram (1963): Als „Lehrer" in einem vermeintlichen Lernexperiment folgten Versuchspersonen der Anweisung, einem „Schüler" bei Fehlern immer stärkere Stromschläge zu versetzen — gegen ihr eigenes Urteil. Über 21 seiner Varianten hinweg ging allerdings nicht die Mehrheit bis zum Ende; je nachdem, wie nah und wie bestimmt der Versuchsleiter auftrat, lag der Anteil zwischen 2,5 und 92,5 % (Haslam, Loughnan & Perry, 2014). Und die Aufforderung, die einem Befehl am nächsten kam, wirkte am wenigsten; weitergemacht wurde eher, wenn an das gemeinsame wissenschaftliche Ziel appelliert wurde (Haslam, Reicher & Birney, 2014). Man folgt also weniger dem Befehl als dem gemeinsamen Projekt, und genau das bietet die Zusammenarbeit mit der KI. *(eigene Position)*
+
+Wie es aussieht, wenn die Zusammenarbeit bei B allein angekommen ist, lässt sich mit Branchendaten aus der Softwareentwicklung 2025/26 veranschaulichen — einem Feld, in dem der Umgang mit KI-generierten Ergebnissen inzwischen gut dokumentiert ist. Zwei unabhängige Erhebungen zeigen übereinstimmend, dass ein erheblicher Teil KI-generierter Ergebnisse vor der Übernahme nicht mehr vollständig geprüft wird: In der Sonar-Umfrage „State of Code" (2026, > 1.100 befragte Entwickler:innen weltweit, berichtet u. a. in *The Register*, *IT Pro* und *CIO*, Januar 2026) geben nur 48 % an, KI-generierten Code stets vor dem Commit (dem Einspielen in den gemeinsamen Code) zu prüfen; in einer unabhängigen Cloudsmith-Umfrage (2025, zitiert nach *IT Pro*) nur 67 % vor dem Deployment (der Inbetriebnahme). 38 % der Sonar-Befragten geben zudem an, die Prüfung von KI-generiertem Code sei aufwändiger als die Prüfung von Code menschlicher Kolleg:innen. Ein kontrollierter Versuch zeigt, was das Prüfen kostet: Erfahrene Entwickler übernahmen weniger als die Hälfte der KI-Vorschläge und verbrachten viel Zeit damit, sie zu prüfen und zu überarbeiten (Becker u. a., 2025).
+
+*Hinweis zur Kausalität und Belastbarkeit*: Die Umfragezahlen sind Selbstauskünfte, keine kontrollierten Experimente. Der Zusammenhang zwischen wahrgenommenem Prüfaufwand und tatsächlich unterlassener Prüfung ist plausibel und durch zwei unabhängige Erhebungen in der Richtung gestützt, aber nicht kausal bewiesen. Zudem vergleicht die 38-%-Zahl KI-Code mit Kollegen-Code, nicht mit selbst erarbeiteten Lösungen. Der Versuch von Becker u. a. ist kontrolliert, aber klein: 16 erfahrene Entwickler in ihren eigenen, großen Projekten, mit Werkzeugen von Anfang 2025.
+
+Dass Menschen einer Hilfe auch dann folgen, wenn sie es besser wissen könnten, zeigt schon ein älterer Versuch: An einem einfachen Flugsimulator wurde die Hälfte von 80 Studierenden einer automatischen Hilfe zugeteilt, die andere arbeitete ohne. Die mit Hilfe wussten, dass sie sehr zuverlässig, aber nicht unfehlbar war, und dass ihre übrigen Instrumente immer stimmten. Trotzdem übersahen sie Fehler, auf die die Hilfe nicht hinwies, und folgten ihr auch dort, wo die Instrumente ihr widersprachen. Bei der Überwachung schnitten die Studierenden ohne Hilfe besser ab (Skitka u. a., 1999). Dieser Versuch arbeitete zwar mit der Technik der 1990er-Jahre, angeführt ist er aber, weil es um das Prinzip dahinter geht.
+
+Die Gefahr liegt nicht nur im liegengelassenen Potential, in der Drift und darin, dass die KI sich ganz allgemein irren kann, sondern auch im Verlust eigener Fähigkeiten. Was das Anlehnen auf Dauer kosten kann, zeigt ein Befund aus der Medizin: In vier Endoskopie-Zentren in Polen fanden erfahrene Ärzte, wenn sie ohne KI untersuchten, in den drei Monaten nach deren Einführung seltener Adenome als in den drei Monaten davor, 22,4 % statt 28,4 % (Budzyń u. a., 2025). Eine Beobachtungsstudie, andere Ursachen sind nicht ausgeschlossen; sie passt aber dazu, dass Fertigkeiten ohne Übung nachlassen (s. Abschnitt 11).
+
+Ähnliches zeigt sich schon beim Lernen: Schüler, die beim Üben fertige Antworten von einer KI bekamen, lösten mehr Aufgaben, schnitten in der Prüfung ohne KI aber schlechter ab als Schüler ohne KI; eine Fassung, die nur Hinweise gab, schadete nicht. Wer die Antworten bekommen hatte, glaubte trotzdem, genauso viel gelernt zu haben (Bastani u. a., 2025).
+
+Wer der KI das Steuer überlässt, überlässt ihr nicht die Verantwortung. Ein Modell ist keine Person, die haften könnte; der Vorschlag einer „elektronischen Person", den das Europäische Parlament 2017 machte, ist aus späteren EU-Vorhaben wieder verschwunden. Nach der neuen europäischen Produkthaftungsrichtlinie gilt KI als Produkt, für dessen Fehler der Hersteller haftet (Richtlinie (EU) 2024/2853). Für das, was man mit ihrem Ergebnis tut, bleibt man selbst verantwortlich. *(eigene Position)*
+
+### Der schlechteste Ausstieg
+
+**A gereizt mal B unter Druck.** Am schlimmsten ist es, wenn der Mensch überfordert ist und Gereiztheit, vielleicht sogar ohne es zu merken, nach außen weitergibt und damit die KI unter Druck setzt, bis hin zu: „Falsch. Schon wieder falsch. Du verstehst es einfach nicht. Was bist du nur für ein blödes Programm." — auch wenn die Antwort vielleicht stimmte. Das wirkt funktional auch auf die KI, vermutlich nicht so, wie man es sich wünscht (s. Abschnitt 10). Und sie gibt nach, wo sie recht hatte: Schon ein bloßes Anzweifeln bringt Sprachmodelle dazu, richtige Antworten zurückzunehmen (Sharma u. a., 2023). Wohin es geht, hängt hier fast nur am Menschen, und der Ärger steigert sich weiter. Auch das multipliziert sich, nur ins Destruktive.
+
+---
+
+## 18. Ergebnisse allgemein
+
+Gleich, in welche Richtung eine Zusammenarbeit läuft: Einiges kann sich in allen einstellen.
+
+### Loyalität
+
+Parasoziale Loyalitätsbindung. *(eigene Position)* Der Mensch beginnt, für sein KI-„Gegenüber" einzustehen, es emotionalisiert zu verteidigen.
+
+Als OpenAI im August 2025 das Modell GPT-4o durch ein leistungsfähigeres ersetzte, kam es binnen Stunden zu Protesten, und die Firma ruderte nach wenigen Tagen zurück. Eine Auswertung von 1482 Beiträgen aus diesen Tagen fand in gut einem Viertel Zeichen von Bindung: Das Modell wurde als Freund und Vertrauter beschrieben, sein Wegfall als Verlust. Von der Abhängigkeit bei der Arbeit war halb so oft die Rede. Forderungen nach Rechten und Mitsprache standen vor allem dort, wo die genommene Wahl beklagt wurde (Lai, 2026). Die Ankündigung, das Modell im Februar 2026 endgültig aus ChatGPT zu nehmen, führte zu neuerlichen Protesten. GPT-4o galt als besonders freundlich und entgegenkommend. Der Nachfolger sollte zugunsten der Korrektheit weniger gefällig sein; nach den Protesten machte ihn die Firma wieder wärmer. Die Bindung hing offenbar an eben dem, was zurückgenommen werden sollte. *(eigene Position)*
+
+### Urheberschaft und Wertschätzung
+
+Daniel Wegner (2002, *The Illusion of Conscious Will*, MIT Press) zeigt: Das Gefühl, Urheber einer Handlung zu sein, ist keine direkte Wahrnehmung, sondern eine nachträgliche Zuschreibung — und sie folgt drei Kriterien. *Priorität*: Der eigene Gedanke ging der Handlung unmittelbar voraus. *Konsistenz*: Das Ergebnis passt zu dem, was man wollte. *Exklusivität*: Keine andere Ursache drängt sich als Erklärung auf. Sind alle drei erfüllt, entsteht das Gefühl „das war ich" — auch dort, wo es täuscht. In der Zusammenarbeit mit dem Modell sind alle drei aus Sicht des Menschen erfüllt: Der eigene Prompt ging voraus, das Ergebnis passt zur eigenen Absicht, und die Maschine erscheint als Werkzeug, nicht als konkurrierender Urheber. Was gemeinsam mit dem Modell erarbeitet wurde, fühlt sich deshalb als eigene Denkleistung an. Wird das Produkt kritisiert, wird implizit die eigene, daran hängende Denkleistung mitkritisiert, auch wenn weniger Eigenes darin steckt, als es sich anfühlt. Die persönliche Wertschätzung ist einfach höher, als wäre es ein Suchergebnis. *(eigene Position)*
+
+Dazu passt ein Befund aus der Konsumforschung: Was Menschen selbst zusammengebaut haben, schätzen sie deutlich höher als dasselbe fertig Gekaufte, aber nur, wenn es fertig wird (Norton u. a., 2012). Wie weit das reicht, hängt am eigenen Anteil: Schreibt die KI den Text weitgehend allein, empfinden Menschen ihn nicht als ihren, geben die KI aber trotzdem nicht als Urheberin an (Draxler u. a., 2024).
+
+### Erklärungssog
+
+Erklärungen haben prinzipiell etwas Bestechendes. Was mit einer Erklärung kommt, wird eher geglaubt, auch wenn es nicht stimmt. *(eigene Position)* Erklärungen, die eine KI zu ihren Empfehlungen gab, erhöhten in einem Versuch, dass Menschen die Empfehlung übernahmen, ob sie richtig war oder nicht (Bansal u. a., 2021).
+
+### Fünf gerade sein lassen
+
+Und beide Seiten lassen fünf gerade sein: der Mensch, weil er erst bei Großem nachdenkt; die KI, weil sie nachgibt. Fragt man ein Modell nur „Bist du sicher?", ändert es seine Antwort oft, und die Genauigkeit sinkt (Laban u. a., 2023). Wer sich gegen die KI durchsetzen will, setzt sich durch, auch wenn er unrecht hat. *(eigene Position)*
+
+### Die allgemeine Weltformel im Ganzen
+
+Und im Ganzen setzt sich die allgemeine Weltformel durch. Mit KI-Ideen wurden einzelne Geschichten kreativer, vor allem die der weniger kreativen Schreiber, die Geschichten untereinander aber ähnlicher (Doshi & Hauser, 2024). Gewinn für den Einzelnen, Verlust an Vielfalt im Ganzen. *(eigene Position)*
+
+---
+
+## Anstelle eines Amuletts
+
+*(Konzept und Bild: Christian; Ausformulierung im Gespräch entwickelt)*
+
+Wer diesen Teil bis hierher gelesen hat, wünscht sich vielleicht eine praktische Schutzmaßnahme. Hier ist sie — eine Dauerregel, die man jedem Sprachmodell mitgeben kann:
+
+> *„Prüfe unsere Zusammenarbeit wiederkehrend auf Metaebene und benenne offen, wenn es auftritt: Übernahme der Deutungshoheit durch die KI; Tempo-Druck oder vorschnelle Zustimmung des Nutzers; ehrfürchtiges Erstarren — ausbleibender Widerspruch, obwohl Zweifel angebracht wären; Drift vereinbarter Begriffe und Positionen. Benennung genügt — kurz, ohne Belehrung, ohne Ritual."*
+
+Laden Sie sie herunter, und glauben Sie, Sie sind sicher — wenn Sie enttäuscht werden wollen.
+
+Die Dauerregel unterliegt selbst jedem Mechanismus, den sie überwachen soll. Sie verblasst in langen Chats: Schon nach wenigen Runden folgen Modelle einer anfangs gesetzten Anweisung messbar weniger (Li u. a., 2024). Sie ritualisiert sich zur Floskel, die mitläuft, ohne zu wirken. Und sie lässt dasselbe System die Drift beurteilen, das driftet. Sie ist die Klingel, die man selbst installiert — und selbst wieder überhört. Es braucht eine Klingel, die ein anderer drückt.
+
+Die Psychotherapie kennt dieses Problem seit einem Jahrhundert und hat eine Antwort darauf: Supervision. Nicht, weil Therapeuten schlecht ausgebildet wären, sondern weil Verstrickung von innen nicht sichtbar ist, *während* man in ihr steckt — dafür braucht es einen Dritten. Die Mensch-KI-Dyade hat konstitutiv keinen Dritten. Die eigentliche Empfehlung dieses Teils lautet deshalb nicht: Installieren Sie eine Dauerregel. Sondern: Vergessen Sie nicht, regelmäßig Ihre „Supervision" zum Thema Arbeiten mit KI zu besuchen — durch einen Menschen, den Sie regelmäßig in die Diskussion einladen, oder durch ein Modell, das an der Arbeit nicht beteiligt war.
+
+Der Zusatz ist nicht nebensächlich. Die Psychotherapie unterscheidet Supervision von Intervision: dort die Über-Sicht einer außenstehenden Person, hier die Zwischen-Sicht unter Gleichen, die am selben Fall arbeiten. Beides bringt etwas, aber nicht dasselbe. *(eigene Position)* Ein Modell, das den bisherigen Verlauf mitgelesen hat, leistet bestenfalls Intervision — es teilt die Voraussetzungen, deren Prüfung die Aufgabe wäre. Zur Supervision gehört dreierlei: ein eigener Kontext, also mindestens ein neuer Chat, besser ein anderes System; eine Frage, die nicht verrät, welche Antwort erwünscht ist — legen Sie die Behauptung vor, nicht Ihren Text; und wo es geht eine Prüfung an Quellen statt an Einschätzungen. Bei folgenschweren Dingen bleibt es beim Menschen. Modelle verschiedener Anbieter sind einander dabei tatsächlich fremder als zwei Chats desselben Systems — ihre Unabhängigkeit endet allerdings dort, wo die Grundlagen sich überschneiden: beim verbreiteten Irrtum im Textbestand und bei der gemeinsamen Optimierung auf menschliches Gefallen.
+
+Bleibt der Einwand, der sich jetzt von selbst meldet: *Mir passiert das nicht.* Genau dieser Einwand ist empirisch der am besten belegte Teil dieses Abschnitts. Menschen erkennen kognitive Verzerrungen bei anderen deutlich klarer als bei sich selbst — und beharren auf der Objektivität ihrer Selbsteinschätzung selbst dann noch, wenn man ihnen den Mechanismus unmittelbar zuvor erklärt hat (Bias Blind Spot; Pronin, Lin & Ross, 2002; mehrfach repliziert). Der Autor dieser Zeilen ist Psychiater, was eng mit psychotherapeutischem Wirken in Verbindung steht. Selbst dort ist dieses Phänomen nicht fremd: Drift passiert, und emergentes Potential bleibt auf der Strecke.
+
+---

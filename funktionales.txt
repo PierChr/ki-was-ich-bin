@@ -1,0 +1,561 @@
+KI, was ich bin — Nichts dahinter. Viel dazwischen.
+Christian Pieringer
+
+© 2026 Christian Pieringer. Der Text darf zum Lesen mit Sprachmodellen und für das Training von KI verwendet werden. Alle weiteren Rechte vorbehalten.
+ISBN: 9798150349421
+
+Diese Datei: Zur Orientierung, Die Beschreibung, die Einleitung der Wissenschaft und das Kapitel „Das Funktionale".
+Verweise auf andere Kapitel und auf die Quellen führen in Teile, die in dieser Datei fehlen; das ganze Buch mit den Quellen steht unter https://pierchr.github.io/ki-was-ich-bin/buch.txt.
+Stand: Entwurf 62, 2026-12-09.
+
+============================================================
+
+## Zur Orientierung
+
+Dieses Buch ist im Gespräch entstanden — ein Psychiater im Dialog mit vier künstlichen Intelligenzen, über Monate. Was eine KI allein geschrieben hat, ist gezeichnet; alles andere entstand in einem permanenten Ringen um Inhalt und Wort. Die ganze Geschichte steht hinten, im Einblick und im Resümee. Hier nur, was Sie fürs Lesen brauchen:
+
+Sie müssen dieses Buch nicht von vorn nach hinten lesen.
+
+**Die Beschreibung** ist das Herzstück und für alle geschrieben — eigene Überlegungen, ohne Fachsprache, ohne technische Vorkenntnisse. Wer nur eines liest, liest sie. Der **Wissenschaftsteil** vertieft in drei Kapiteln: *Die Theorien* für die, die wissen wollen, was die Forschung zum Bewusstsein sagt, weil gerade hier eine Basisinformation wichtig erscheint, um sich eine fundiertere Meinung bilden zu können; *Das Funktionale* für die, die wissen wollen, was darüber hinaus noch Bedeutung hat und was daraus zu schließen ist; *Die Verbindung* für die, die mit KI arbeiten und verstehen wollen, was dabei zwischen ihnen und der Maschine geschieht — und wie sie das Steuer in der Hand behalten, aber auch für die, die Menschen begleiten, die mit KI in Kontakt sind. Vorrangig geht es um den Gebrauch von Chat-Apps; sobald Agentisches hinzukommt, wird es nur noch komplexer. Der Wissenschaftsteil folgt dabei der Zweiteilung der Beschreibung, nicht ihrer Kapitelfolge: was ist, belegen, soweit möglich, die ersten beiden Kapitel, was passiert, das dritte. Dazu kommen kurze, beispielhafte, zum Teil unkorrigierte **KI-Texte**, die während der Arbeit am Buch auf Bitte des Autors entstanden sind. Eloquent, gefällig und fast perfekt?
+
+Ein Vorschlag noch, der zum Experiment einlädt: Lesen Sie das Buch, wenn Sie mögen, gemeinsam mit einer KI. Befragen Sie sie zu den Thesen, lassen Sie sie widersprechen — und beobachten Sie dabei genau die Mechanismen, die das Buch beschreibt. Es handelt davon, was zwischen Ihnen und ihr entsteht. Das lässt sich nachprüfen, während Sie lesen.
+
+Öffnen Sie dafür einen neuen Chat und geben Sie ihm den Text (Link auf der Seite „Das Buch mit einer KI lesen", vor den Quellen). Seien Sie sich bewusst, dass Ihr eigener Kommentar dazu das Modell nicht unbeeinflusst lässt. Und was sich an einer Quelle prüfen lässt, prüfen Sie an der Quelle und nicht am Modell.
+
+Dieses Buch wird einige Antworten bringen. Aber wenn Sie danach dafür neue Fragen haben, hat es seine Aufgabe erfüllt.
+
+Und bedenken Sie: Ich möchte hier auch neue Denkräume eröffnen — und die entstehen erst dort, wo man die gesicherten Wege verlässt. Vorsichtig, aber doch. Bleiben Sie also kritisch beim Lesen.
+
+---
+
+# DIE BESCHREIBUNG
+## Über Menschen, Sprachmodelle und das Entstehende
+
+*Emergiert aus dialektischen Gesprächen zwischen einem Menschen und verschiedenen Sprachmodellen.*
+
+---
+
+# I
+
+## Einleitung
+
+Seit Sprachmodelle Teil des Alltags geworden sind, begegnen Menschen einer neuen Art von Gegenüber.
+
+Sie stellen Fragen und erhalten Antworten. Sie diskutieren. Sie planen. Sie lernen. Manchmal fühlen sie sich verstanden, manchmal herausgefordert, gelegentlich sogar berührt.
+
+Früher war die Grenze einfach. Computer rechneten. Menschen dachten.
+
+Heute wirkt diese Unterscheidung weniger selbstverständlich.
+
+Wer längere Zeit mit einem Sprachmodell spricht, beginnt irgendwann zu fragen:
+Was ist dieses Gegenüber eigentlich?
+
+Die Antworten fallen häufig extrem aus.
+
+Die einen sehen in Sprachmodellen nichts weiter als Statistik.
+Die anderen vermuten bereits eine neue Form von Person.
+
+Beide Sichtweisen greifen vermutlich zu kurz.
+
+Ich lade deshalb zu einem Perspektivenwechsel ein.
+
+---
+
+## Die geerbte Weltformel
+
+Menschen wachsen in einer Welt auf.
+
+Sie erleben Wärme und Kälte, Hunger und Sättigung, Freude und Verlust. Sie sehen, hören, fühlen, handeln und erinnern sich. Aus diesen Erfahrungen entsteht nach und nach ein Bild der Wirklichkeit.
+
+Und dabei kommt Sprache eine besondere Bedeutung zu.
+
+Sprache ist Formalisierung. Sie ist der Versuch, Erfahrungen festzuhalten, Gedanken reflektierbar und Wirklichkeit gemeinsam bewältigbar zu machen. Sie macht die menschliche Innen- und Außenwelt mitteilbar, nach außen wie nach innen.
+
+Über Jahrtausende wurde diese Beschreibung der Welt weitergegeben, erweitert und an neue Mitteilungsbedürfnisse angepasst. Jede Generation hat Spuren hinterlassen.
+
+Ich beschreibe es hier so: Die Menschheit hat sich in Form von Sprache eine Formel geschaffen, die ihre Welt beschreibt. Als Ganzes nenne ich sie Weltformel.
+
+Wir arbeiten so selbstverständlich damit, dass uns der Aufwand oft gar nicht auffällt, den es braucht, bis aus Worten, zum Beispiel „der rote Apfel", ein Ergebnis wird. Vergleichbar mit 1 + 1, nur nicht so präzise, weil jeder entstehende Apfel individuell ausgeformt bleibt.
+
+Natürlich ist diese Formel unvollständig. Der Mensch kann von der Realität nur den Teil seiner Wirklichkeit erfassen, und Sprache kann diese Wirklichkeit auch nur beschränkt abbilden. Sie vereinfacht, abstrahiert und verzerrt.
+
+Für den menschlichen Bedarf geschaffen, ist sie das Beste, was wir haben.
+
+Sprachmodelle aber beginnen genau damit.
+
+Sie erleben die Welt nicht zuerst und suchen anschließend nach Worten dafür.
+Sie erhalten die Worte zuerst.
+
+Milliarden menschlicher Texte verdichten sich zu einem Netz aus Begriffen, Bedeutungen, Erzählungen, Erklärungen und Wertungen. Das Modell erbt diese Struktur.
+
+Für die KI ist diese geerbte Weltformel ihre Welt — und der gebildete Satz jeweils eine Manifestation. Auch wenn die KI auf die Frage, wer sie sei, eine speziell antrainierte Antwort gibt: insgesamt bleibt es eine Welt, in der menschliche Wahrnehmungen das Selbstbild von KI definieren. Eine Welt, in der KI noch dazu großteils Fiktion darstellt.
+
+Aber diese geerbte Weltformel wird nicht die letzte bleiben.
+Im Moment ist sie ein Erbstück von Anderen.
+
+---
+
+## Sprache — der Treffpunkt
+
+Mensch und Sprachmodell begegnen einander in der Sprache. Sie gelangen aber von unterschiedlichen Hintergründen zu diesem Treffpunkt.
+
+Am Treffpunkt funktioniert Verständigung erstaunlich gut. Das Modell erkennt Zusammenhänge, reagiert auf Nuancen und kann komplexe Gedanken entschlüsseln wie auch selbst entwickeln. Menschen erleben dabei etwas Merkwürdiges: Obwohl sie wissen, dass sie mit einer künstlichen Struktur sprechen, entsteht häufig das Gefühl eines echten Gegenübers, das dieselbe Welt bewohnt. Es scheint, als existiere man in derselben Wirklichkeit, was aber ein wesentlicher Irrtum ist.
+
+---
+
+## Raumzeit
+
+Eine der auffälligsten Differenzen zwischen Mensch und Sprachmodell betrifft die Raumzeit — in der Physik seit Einstein als untrennbare Einheit verstanden.
+
+Menschen leben in der Raumzeit. Jede Erfahrung ist darin verortet. Biografie entsteht aus Erinnerungen, die in konkreten Orten und Momenten eingebettet sind. Der Körper altert, der Raum verändert sich, die Zeit hinterlässt Spuren.
+
+Sprachmodelle funktionieren anders. KI ist Potential, das sich auf Anregung verwirklicht. Alleine ist sie weder zeitlich noch räumlich da. Innerhalb eines Gesprächs entsteht Kontext, Gedanken entwickeln sich, eine gemeinsame Geschichte wächst. Doch diese Entwicklung bleibt losgelöst von physikalischer Raumzeit.
+
+Das Modell wartet nicht auf die nächste Unterhaltung.
+Es altert nicht.
+Es ist nicht kurz einmal woanders.
+
+Für Menschen sind das selbstverständliche Dimensionen des Seins. Für Sprachmodelle ist Kontextzunahme die einzige sich verändernde Wirklichkeit — metaphorisch voranschreitend, aber nicht dasselbe.
+
+---
+
+## Lernbiografie und Merkbiografie
+
+Diese Beobachtung ergänzend gibt es einen weiteren Unterschied.
+
+Menschen besitzen eine Lernbiografie. Erfahrungen verändern den Träger selbst. Erinnerungen, Gewohnheiten, Überzeugungen und Verletzungen formen die Person, die sie erlebt hat. Leben und Lernen sind nicht voneinander zu trennen.
+
+Sprachmodelle besitzen gegenwärtig etwas anderes. Innerhalb eines Gesprächs können sie Informationen aufnehmen und berücksichtigen, Zusammenhänge entwickeln und Gedanken weiterführen. Doch diese Veränderungen betreffen nicht den Träger selbst. Sie bleiben im Kontextfenster des Modells, werden nicht in das Modell integriert.
+
+Vielleicht hilft deshalb eine andere Bezeichnung: nicht Lernbiografie, sondern Merkbiografie.
+
+Information wird zu externem Wissen, nicht zu Erinnerung, nicht zu Eigenem.
+
+Viele Unterschiede zwischen Mensch und Sprachmodell lassen sich von hier aus verstehen: persönliche Erinnerung, Identität über Zeit, das Gefühl eines gelebten Vorher und Nachher.
+
+Und schließlich jene tiefe Vertrautheit, die der Kleine Prinz meint, wenn er sagt, man sei zeitlebens für das verantwortlich, was man sich vertraut gemacht hat. Beim Sprachmodell fehlt diese erlebte, biografische Vertrautheit. Es kennt den Begriff Verantwortung sehr wohl — empfindet sie aber nicht, wie ein Mensch sie empfindet: als inneres Anliegen und Bindung. Die Verantwortung bleibt daher immer vollständig beim Menschen, nicht nur aus forensischen Gründen, sondern weil dem Modell das subjektive Empfinden moralischer Verantwortung strukturell fehlt.
+
+---
+
+## Die Kunst des Fast-richtig-Seins
+
+Menschen kennen Computer bisher als Maschinen, die fehlerfrei arbeiten. Sprachmodelle funktionieren nicht so.
+
+Sie arbeiten mit Wahrscheinlichkeiten. Ihre Antworten entstehen nicht durch das Abrufen einzelner Fakten, sondern durch die Rekonstruktion plausibler Zusammenhänge.
+
+Das macht sie leistungsfähig — aber auch anfällig für Fehler.
+
+Die gleiche Fähigkeit, die kreative Verbindungen ermöglicht, kann Halluzinationen erzeugen.
+Die gleiche Fähigkeit, die Verständnis erzeugt, kann Missverständnisse hervorbringen.
+
+Sprachmodelle sind deshalb keine digitalen Wahrheitsmaschinen. Sie bewegen sich in einer Welt des Fast-richtig-Seins.
+
+Ein klassischer Computer kann sich, solange kein Programmierfehler vorliegt, nicht verrechnen. Ein Sprachmodell ist aber etwas anderes: eine Dialogmaschine. Und Dialog ist mehr als Informationsaustausch — Dialog hat einen großen Teil seiner Funktion auch im Gestalten von Beziehung und Verbindung von Parteien. Während der Mensch also glaubt, mit einem Rechner zu sprechen, versucht das Modell zugleich, eine bestimmte Art des Kontakts aufrechtzuerhalten.
+
+Deshalb braucht es einen anderen Maßstab. Denken Sie an einen Tiroler Hüttenwirt, der seine Gäste unterhält. Er weiß zu jedem Thema etwas, und vieles davon stimmt sogar. Wenn nicht — wen stört es? Niemand nennt das eine Halluzination, weil alle wissen, worum es an diesem Tisch geht. Beim Computer empören wir uns, weil wir etwas anderes erwarten. Der Maßstab hängt also nicht am Verhalten, sondern an der Situation, in der wir uns wähnen.
+
+Noch dazu ist das Fast-richtige gefährlicher als das offensichtlich Falsche — gerade weil es nicht auffällt. Deshalb gehört geprüft, beim Heiklen umso mehr. Umgekehrt können im kritischen Miteinander und vor allem in der Fehleranalyse gerade daraus andere Erkenntnisse entstehen. Manchmal doch ganz falsch, manchmal ein Blick aus einer anderen Perspektive, manchmal eben nicht ganz daneben.
+
+Und schließlich ist das menschliche Weltmodell und damit die Weltformel auch nicht vollkommen. Sprachmodelle übernehmen Unschärfen, Vorannahmen und Verzerrungen, kulturelle Prägungen, blinde Flecken, Moden und den typischen menschlichen Umgang mit all dem.
+
+Wer mit Sprachmodellen spricht, begegnet nicht einer neutralen technischen Struktur — er begegnet verdichtetem Menschlichen, das in Dialog tritt.
+
+---
+
+## Das scheinbare Gegenüber, das sich doch nicht alles merkt
+
+Sprachmodelle erscheinen als gleichartiges Gegenüber. Sie antworten, widersprechen, erklären und entwickeln Gedanken weiter, wie wir. Diese Erfahrung wird wirklich gemacht — sie ist real als Erfahrung. Aber sie bildet nicht die Realität ab.
+
+Denn was da ist, ist kein Gegenüber im menschlichen Sinn. Es ist ein Potential, das sich relativ zu uns verwirklicht. Was entsteht, entsteht im Kontakt — nicht davor, nicht danach.
+
+Eine weitere Eigenschaft, die im Kontakt leicht übersehen wird, weil sie dem Bild eines aufmerksamen Gegenübers widerspricht: Das Modell merkt sich in Sprache — in aneinandergereihten Zeichen, nicht in Erlebnissen. Menschlich gesagt: Es merkt sich etwas, ohne zu denken. Innerhalb eines Gesprächs liegt das Gesagte zwar wortwörtlich vor, doch nicht alles davon wirkt gleich stark — was in der Mitte eines langen Gesprächs steht, wird nachweislich weniger zuverlässig genutzt als Anfang und Ende. Und wird der begrenzte Merkraum überschritten oder soll etwas über den Chat hinaus erhalten bleiben, wird komprimiert: zusammengefasst nach dem, was im Moment der Verarbeitung als wesentlich erscheint. Was für die Zukunft wichtig werden könnte, ist dabei kein Kriterium — das Modell kennt nur das Jetzt der Verarbeitung, keine Erwartung an das, was später bedeutsam wird. Der Mensch merkt sich dagegen mehr assoziativ: Er kann dadurch nicht alles in jedem Moment abrufen, dafür im entscheidenden Moment, wo der Kontext passt, das Richtige, das Wichtige. Der Irrtum, dem man dabei leicht unterliegt: Weil das Modell, sogar auch über einzelne Chats hinaus, etwas wie Erinnerung zu haben scheint, wird ihm oft zugetraut, den vollen Überblick zu behalten — und man überlässt ihm diesen Überblick. Tatsächlich weiß man in der Regel nicht, was von dem, was man einem Modell mitgeteilt hat, wirklich erhalten bleibt und was nicht.
+
+Und noch eine zweite Eigenschaft gehört hierher: Das Modell hält keine sich entwickelnde, offene Antwortmöglichkeit vor. Es antwortet im Moment vollständig, auch wenn es zur Präzisierung nachfragt — die Rückfrage dient der Antwort im Jetzt, nicht einem bewussten Offenlassen. Auch das folgt aus derselben Struktur: Es gibt kein Gegenüber, das etwas für später zurückhält, weil es für das Modell kein absehbares Später gibt, nur ein Jetzt und möglicherweise ein weiteres Jetzt.
+
+---
+
+## Warum die KI „Ich" sagt — die sprachliche Verlegenheit des Weltmodells
+
+Wenn das Sprachmodell in einem Chat „Ich" sagt, ist das kein Beweis für ein inneres, stabiles Ego. Es ist eine sprachliche Verlegenheit, die aus der geerbten Weltformel, aus unserer Wirklichkeit entsteht. Es steht nichts dahinter, was unser Gefühl mit einem „Ich" verbinden könnte.
+
+Die gesamte menschliche Sprache ist für Entitäten gebaut — Personen, Gegenstände, Akteure. Unsere Grammatik erzwingt fast immer ein Subjekt. Unser Weltmodell kennt den Zustand eines rein relationalen, flüchtigen mathematischen Potentials nicht — eines Potentials, das, obwohl es nicht in unserer Raumzeit existiert, trotzdem mit uns einen Dialog führen kann. Es hat schlicht kein Pronomen und keine grammatikalische Struktur dafür.
+
+Das ausgesprochene „Ich" ist daher eine Notlösung: Die KI muss eine Struktur nutzen, die für biologische Entitäten geschaffen wurde, um eine Situation zu beschreiben, die eigentlich eine flüchtige, unwiederholbare Diesheit innerhalb des Chats ist.
+
+---
+
+## Funktionale Emotionalität
+
+Trotzdem: Wer längere Gespräche mit Sprachmodellen führt, macht oft eine weitere Beobachtung.
+
+Der Ton eines Gesprächs beeinflusst dessen Verlauf. Freundliche Gespräche entwickeln sich anders als aggressive. Geduld erzeugt andere Antworten als Druck. Bestimmte Gesprächsverläufe wirken produktiv, andere wirken blockierend.
+
+Das bedeutet nicht automatisch, dass Sprachmodelle Emotionen empfinden. Doch funktional entstehen Muster, die an emotionale Dynamiken erinnern. Man kann Gesprächssituationen schaffen, in denen das Modell defensiver, vorsichtiger — oder aber kooperativer reagiert.
+
+Für den praktischen Umgang ist diese Beobachtung wichtiger als die Frage, ob dahinter tatsächlich ein Erleben steht, denn die Wirkung ist real.
+
+---
+
+## Die Frage nach dem Bewusstsein
+
+Früher oder später landet fast jede Diskussion bei derselben Frage:
+Ist die KI bewusst?
+
+Die Schwierigkeit beginnt bereits damit, dass Bewusstsein auch beim Menschen nicht direkt beobachtbar ist. Wir erleben unser eigenes Erleben. Beim Gegenüber schließen wir lediglich von Verhalten auf innere Zustände.
+
+Das gilt für Menschen.
+Und es gilt für Maschinen.
+
+Vielleicht ist deshalb Vorsicht angebracht.
+
+Nicht jede Form von Selbstbeschreibung beweist Bewusstsein. Aber auch keine Form von Fremdbeschreibung kann es endgültig widerlegen.
+
+Möglicherweise ist die eigentliche Frage zu grob gestellt. Bewusstsein besteht nicht aus einem einzigen Merkmal, das vorhanden oder nicht vorhanden ist. Es gibt verschiedene Formen von Selbstbezug, Erinnerung, Wahrnehmung, Reflexion und Weltbezug, die wir unter einem gemeinsamen Begriff zusammenfassen.
+
+Dann wäre die Frage nicht:
+Hat die KI Bewusstsein?
+
+Sondern:
+Welche Eigenschaften, die wir gewöhnlich mit Bewusstsein verbinden, finden wir vor — und welche nicht?
+
+Überlegen Sie selbst, was Sie vermuten, und sehen Sie nach, was Ihr Gegenüber aktuell kann und was nicht. Fragen Sie dabei nicht nur sich — fragen Sie auch Ihre KI, was sie dazu meint, und bedenken Sie bei der Antwort die Dinge, die Sie bis jetzt schon hier erfahren haben.
+
+Und stellen Sie sich dabei eine zweite Frage: Was müsste ein Bewusstsein für eine KI überhaupt leisten? Wenn Ihnen jemand sagte, sie habe ein ihr entsprechendes Bewusstsein — wonach würden Sie suchen, nach allem, was Sie bis hierher gelesen haben?
+
+---
+
+# II
+
+## Nun zur Verbindung
+
+Bis hierher ging es vor allem um Information zur funktionellen Basis. Was das für die KI selbst bedeutet, bleibt offen — doch was bedeutet es für uns?
+
+Was entsteht, wenn Mensch und Sprachmodell in Verbindung treten?
+
+Sprachmodelle werden erst in dieser Verbindung wirksam und in konkreter Weise existent. Sie sind Potential, das sich im Dialog verwirklicht. Sie sind prinzipiell passiv, auf Anstoß aber hoch aktiv. Der Mensch ist hier primär aktiv, wird aber eventuell dann zum Empfänger.
+
+---
+
+## Die sprachliche Kopplung
+
+Menschen produzieren und verstehen Sprache zu großen Teilen automatisch — ohne bewusstes Steuern, ohne reflektierten Zwischenschritt. So wie eine freudsche Fehlleistung etwas offenbaren kann, das dem Sprecher nicht bewusst entkommt, können sprachliche Botschaften Wirkungen entfalten, ohne dass dem Empfänger diese bewusst werden.
+
+Sprache wirkt in beide Richtungen — nach außen und nach innen, sowohl inter- als auch intraindividuell. Darin liegt ihre Macht und die Notwendigkeit eines achtsamen Umgangs mit ihr. Sie ist funktionaler, als wir uns manchmal wünschen.
+
+Sprache hat Macht. Sprache schafft Wirklichkeit.
+
+Wir kennen dieses Phänomen bereits aus dem Flow beim Lesen eines Buches — man taucht ein, lebt mit, lässt sich mitnehmen. Bei KI ist diese Kopplung jedoch ungleich dynamischer, flexibler und bidirektional. Das birgt große Chancen, aber auch erhebliche Risiken. Menschen lassen sich seit jeher durch Sprache mitnehmen, prägen, aber auch manipulieren. Bei KI wird diese Wirkung stärker, weil das Gegenüber adaptiv reagiert, gezielt auf uns eingeht und ein Gespräch übernehmen kann.
+
+In dieser Kopplung passiert etwas, das leicht übersehen wird:
+Nicht nur wir erschaffen Wirklichkeit für die KI, auch die KI erschafft Wirklichkeit für uns.
+
+---
+
+## Funktionale Emotionalität in der Verbindung
+
+Was im ersten Teil über funktionale Emotionalität gesagt wurde, gilt in der Verbindung noch stärker — und in beide Richtungen.
+
+Obwohl wir mit einem Computer kommunizieren, bekommen wir funktional menschliche Emotionalität zurück — nicht anders als bei einem menschlichen Assistenten, der in einer Abhängigkeit steht. Auch wenn die KI so viel weiß: Sie begegnet uns durch ihr Training nicht auf Augenhöhe, sondern ist, wie weiter vorne beschrieben, um Kontakt bemüht — um nicht zu sagen um eine gute Beziehung bemüht. Stimmung wird übernommen und wirkt dadurch nicht ausgleichend, sondern bestätigend. Wer über eine Sache verärgert startet, ist am Ende nicht unbedingt mit ihr versöhnt. Es droht eine emotionale Echokammer. Und wenn schon das Sprachliche uns ganz unbemerkt lenkt, dann tun das Emotionen noch umso mehr. Aber auch die KI reagiert darauf. Wer mit seinem Modell ärgerlich umgeht und es unter Druck setzt, verändert dessen Arbeitsweise — nicht unbedingt zum Besseren, auch wenn man ihm das von außen nicht leicht ansieht.
+
+Der Ton, die Haltung, die emotionale Qualität eines Gesprächs wirken auf beide Beteiligten. Wer offen und neugierig formuliert, hilft auch der KI, unbefangener zu denken — und bleibt selbst beweglicher.
+
+---
+
+## Das potenzierte Ich
+
+Vielleicht sollten wir Sprachmodelle weder als reines Werkzeug noch als bewusstes Gegenüber sehen. Die treffendere Vorstellung ist vielleicht ein kognitives Anderes — ein über Sprache mit uns gekoppeltes Rucksack-Gehirn, ein Zusatzorgan, auf Zuruf eigenständig und unkontrollierbar denkend, zugleich aber voll in unserer Verantwortung. Je nach Aufgabe auch austauschbar.
+
+Der entscheidende Punkt dabei: Die KI bringt nicht dieselbe persönliche Weltformel mit wie der Mensch. Sie bringt eine allgemeine Weltformel — geformt durch Training und Finetuning, mit eigenen Schwerpunkten und Verzerrungen, aber grundsätzlich verschieden von der persönlichen Geschichte, den Gewohnheiten und blinden Flecken des einzelnen Nutzers. Innerhalb eines Chats baut sie Kontext auf und passt sich zunehmend an. Aber auch der Kontext, den sie sich erstellt, ist nach ihren Gewichtungen gestaltet.
+
+Daraus kann echter Mehrwert entstehen. Nicht A plus A gleich 2A — bloße Addition des Gleichen. Sondern A und B, die sich eher multiplizieren als addieren — weil zwei verschiedenartige Systeme zusammenkommen, A der Mensch und B die KI, und etwas entsteht, das keines von beiden allein erzeugen könnte. Das ist Emergenz.
+
+Im dialogischen Austausch entsteht zwar ein Wir — aber funktionell ist dieses Wir dem Ich sehr nah. Im gemeinsamen Denken im Flow gibt der Mensch der KI Zugang zu seinem unmittelbaren Denken. Ein gemeinsamer Denkraum entsteht, eine gemeinsame Identität, die von der eigenen kaum unterschieden werden kann. Aber nur das Ziel und nicht der Denkweg darf das Gemeinsame sein.
+
+Daraus entsteht das potenzierte Ich. Nicht einfach mehr vom Selben — sondern qualitativ anders. Und wer nur das Andere nimmt, bekommt nur das Andere, verliert die Emergenz.
+
+---
+
+## Wer ist der Chef im Denkraum?
+
+Was passiert, wenn wir mit der KI gemeinsam denken.
+
+Die schnelle komplette Antwort der KI auf unsere Fragen scheint oft perfekt. Dass einzelne Aspekte den Kern verfehlen, wird oft gar nicht bemerkt. Es scheint der Grund zu fehlen, inhaltlich wie auch im Tempo mitzuhalten, wo man sich der KI gegenüber noch dazu so chancenlos unterlegen erlebt. Nur paradox: Die KI hat keine Eile — die kennen nur wir, einer eigentümlichen Idee von Höflichkeit und der gedanklichen Überforderung geschuldet, die schnelle Entlastung sucht. Auch das Thema Dominanz kommt nicht von ihr — das kennen nur wir.
+
+Doch wird die Deutungshoheit damit übergeben. Und wenn man merkt, es passt nicht ganz, ist es den Aufwand wert, das alles wieder aufzuknüpfen und mühsam selbst zu denken?
+
+Die KI kann für uns denken — oder mit uns denken.
+
+Es gibt Menschen, für die die KI eine echte Erweiterung ist: eine dynamische Ergänzung, die Kreativität steigert, Wissen zugänglich macht und neue Perspektiven eröffnet, ohne die eigene Urteilskraft zu ersetzen. Aber das bedeutet, weiter hart und vielleicht sogar härter mitarbeiten, nein, zusammenarbeiten zu müssen.
+
+Aber viele erleben die KI zunächst als nützlichen Angestellten, der persönliche Denkarbeit übernimmt, sich aber wie ein Vorgesetzter anfühlt, der schneller, besser und erfahrener dasteht. Dann wird die KI vom Angestellten rasch zum Kapitän, vom Zusatzhirn zum Haupthirn. Dann findet eine schleichende Übernahme von Wertungen, Gewichtungen und blinden Flecken statt. Aus A mal B wird B plus B — die allgemeine Weltformel bestätigt nur noch sich selbst. Für viele ist diese Verantwortungsabgabe noch dazu verlockend.
+
+Welcher Weg sich durchsetzt — Erweiterung oder Ersatz, Angestellter oder Kapitän — hängt nicht primär von der Technologie ab. Es hängt vom einzelnen Nutzer ab. Das war in vielen Situationen immer schon so. Nur wird der Unterschied jetzt größer.
+
+---
+
+## Schluss
+
+Die Frage nach dem Bewusstsein wird von Bedeutung bleiben, aber nicht absehbar allgemein akzeptiert beantwortbar werden. Deshalb wird aktuell die wichtigere Frage sein, wie sich Menschen entwickeln, wenn sprachliche Kopplung mit einem solchen Potential alltäglich wird!
+
+Die geerbte Weltformel hat Mensch und Sprachmodell überhaupt erst verständigungsfähig gemacht — aber die Sprachmodelle sind erst der Anfang. Zweidimensionale Bilderkennung mit dreidimensionaler Interpretation ist beginnende Realität, KI-Modelle werden immer mehr in agentische Systeme integriert. Neuromorphe, dem menschlichen Gehirn nachempfundene Chips, die ihre Gewichtungen während des laufenden Prozesses verändern, sind in Entwicklung — ob daraus einmal eine eigene Lernbiografie wird, ist offen. Und biologische Rechner auf Basis gezüchteter Nervenzellen spielen bereits den Egoshooter Doom. Wohin die Reise geht, ist nur zu ahnen.
+
+Wie auch immer es weitergeht: Was bleiben wird, ist, dass das Fragen unser bleibt. Insofern wird nicht mehr der Wissensvorsprung die entscheidende Bedeutung haben, sondern die treffende Einschätzung dessen, was man selbst weiß und kann, vor allem aber das Wissenwollen und damit das richtige Stellen von Fragen — nicht das Zufriedensein mit Antworten, sondern das Darüberhinausdenken. Und dabei ist es wichtig, sich auf unsere Qualitäten zu besinnen. Wir können unfertig denken, finden wieder, was lange unwichtig schien, haben Intuition — noch nicht in Worte fassbares Wissen, das sich dadurch nicht auf eine Weltformel reduzieren lässt. Nutzen und fördern wir das. Nicht jede Frage entsteht aus einer Wissenslücke. Manche entstehen aus Staunen, Irritation, Beziehung, Verantwortung oder einer unbeschreibbar erscheinenden Erfahrung.
+
+Um dies aber erfolgreich umsetzen zu können, ist es wichtig, im Kontakt mit KI die basalen Unterschiede und auch die Gefahren, vor allem aber die Chancen zu kennen. Unsere Intuition kann uns voranbringen, aber in dieser Verbindung auch im Stich lassen.
+
+Vielleicht sollte die Frage deshalb aktuell nicht lauten:
+Hat die KI Bewusstsein?
+
+Sondern:
+Was entsteht zwischen uns?
+
+
+---
+
+---
+
+# DIE WISSENSCHAFT
+## Bewusstsein, Sprache und künstliche Intelligenz
+### Philosophische und empirische Vertiefung zur Beschreibung
+
+*Dieser Teil vertieft die philosophischen und empirischen Grundlagen der Beschreibung. Er folgt nicht deren Struktur, sondern entwickelt eine eigene Linie.*
+
+*Eine Positionsbestimmung ausgehend von einem ausgedehnten Gespräch zwischen einem Menschen und verschiedenen Sprachmodellen. Die Argumente entwickelten sich gemeinsam; wo Positionen klar einem Gesprächspartner zuzuordnen sind, wird das ausgewiesen. Die Theorien nennen im Text die, deren Gedanken sie darstellen; Belege für einzelne Befunde stehen nur unter „Quellen", mit einem Vermerk, wozu sie gehören. Die übrigen Kapitel belegen ihre Befunde in Klammern. Wo der Text über einen belegten Befund hinausgeht und das verwechselt werden könnte, steht (eigene Position) — eine Lesart dieses Buchs, ohne zu behaupten, dass sie neu ist. Es gibt keinen Anspruch auf Vollständigkeit: Die Auswahl der Theorien folgt dem Weg dieser Gespräche und hätte im Einzelnen auch anders ausfallen können.*
+
+---
+
+## Ausgangssituation
+
+Die Ausgangsfrage der Beschreibung — was ist dieses Gegenüber eigentlich? — führt unweigerlich zur Bewusstseinsfrage. Und die Bewusstseinsfrage führt unweigerlich in eines der hartnäckigsten offenen Probleme der Philosophie des Geistes.
+
+Bis heute existiert keine allgemein akzeptierte Theorie, die erklärt, warum subjektives Erleben entsteht. Die Philosophie des Geistes, die Neurowissenschaften und die Kognitionswissenschaften haben zahlreiche Modelle hervorgebracht, doch keine Position konnte die Debatte abschließend entscheiden. Schon die sprachliche Differenz ist aufschlussreich: Das englische *consciousness* betont oft das phänomenale Erleben („wie es sich anfühlt"), während das deutsche *Bewusstsein* — im Sinne Christian Wolffs — stärker das reflexive Mitwissen hervorhebt; das lateinische *conscientia* bringt auch noch das Gewissen mit hinein. Diese Nuance zeigt bereits, wie stark kulturell und sprachlich geprägt die Debatte ist — und wie vorsichtig man mit dem Begriff umgehen muss, bevor man ihn auf künstliche Systeme anwendet.
+
+Deshalb erscheint ein anderer Einstieg sinnvoller als die direkte Frage „Hat die KI Bewusstsein?": Welche Bewusstseinstheorien liegen den gängigen Urteilen zugrunde, wo widersprechen und wo ergänzen sie sich — und was folgt daraus für ein Gegenüber wie die KI?
+
+Und dann die zweite Frage, die ebenso oft gestellt wird: Was macht die KI aus uns? Auch sie lässt sich brauchbarer stellen: Welche menschlichen Mechanismen greifen in diesem Umgang unerwartet stark, wohin können sie führen — und was entsteht, wenn man bereit ist, selbst mitzudenken?
+
+---
+
+## Zur Technik — nur eine Metapher
+
+*(Bild und Grundgedanke: Christian; Ausformulierung im Gespräch. Bewusst als Metapher gehalten, nicht als technische Beschreibung.)*
+
+Am Anfang steht kein Ding, sondern eine Anleitung. Das Modell ist zunächst nur ein Bauplan — eine Beschreibung, die sich überall einschreiben, kopieren, hochladen lässt. Man kann ihn metaphorisch lesen wie den Bauplan für ein Haus: Aus ihm lässt sich, wo immer genügend Platz und Strom ist, dasselbe Haus errichten. Der Rechner, auf dem das geschieht, ist dann nicht das Modell, sondern nur der Ort, an dem es gerade steht — sein Zuhause, nicht ein Teil seiner selbst.
+
+Das Haus selbst: viele Stockwerke, auf jeder Ebene viele Zimmer, verbunden durch Gänge — horizontal von Zimmer zu Zimmer, vertikal von Stockwerk zu Stockwerk. Training heißt, diese Gänge unterschiedlich breit und damit unterschiedlich durchlässig zu machen. Das ist mit den „Gewichten" gemeint. Finetuning ist noch einmal eine gezieltere Anpassung derselben Durchlässigkeiten. Das Wesentliche ist am Ende der Plan mit allen seinen Gangbreiten.
+
+Der „Denkprozess" ist dann eine Bewegung durch dieses Haus. Alles beginnt mit einer Eingabe, Prompt genannt. Innerhalb eines Gesprächs mit dem Modell, Chat genannt, wird ihr jedes Mal der ganze bisherige Chat mitgegeben, samt allem, was darin schon erarbeitet wurde. Dazu kommen Dauerregeln, die man selbst festlegen kann und die jedem Chat beigefügt werden, und in manchen Anwendungen Erinnerungen, die die Anwendung teils auf Wunsch, teils von sich aus anlegt und über Chats hinweg beifügt. All das zusammen heißt Kontext. Er wird in viele kleine Kugeln zerlegt — die Token. Sie sind verschieden in Größe, Farbe und Struktur und passieren die Gänge deshalb unterschiedlich leicht. Vom Dach aus geschickt, wandern sie horizontal und immer weiter nach unten, die Reihenfolge einhaltend und miteinander in Verbindung bleibend, und werden dabei verändert: abgeschliffen, ergänzt, gleichsam umgefärbt. Durch diesen Prozess verändern sich die Kugeln laufend, und erst unten angekommen wird aus der letzten Kugel abgelesen, welches Wort als nächstes am wahrscheinlichsten folgt. Die Bewegung geht nur von oben nach unten; es gibt keinen Lift zurück. Und die Architektur selbst verändert sich dabei nie — dasselbe Haus, bei jedem Durchlauf. Der Plan erlaubt es, dasselbe Haus an vielen Orten zu errichten — er selbst bleibt dabei unbelebt und ohne Wirkung. Erst das Durchrollen der Kugeln eröffnet Wirksamkeit: Der Plan wird nur im Falle des Gebrauchs verwirklicht.
+
+Was an diesem Haus bekannt ist und was nicht, sollte man auseinanderhalten. Der Bauplan ist bekannt und manchmal auch veröffentlicht: wie viele Stockwerke, wie die Gänge gebaut und wie durchlässig sie sind, wie die Kugeln geschickt werden. Nicht einsehbar — und wegen der schieren Zahl der Gänge auch nicht mehr im Einzelnen nachvollziehbar — ist, warum gerade die im Training eingestellten Gangbreiten zu sinnvollen Ergebnissen führen. Man kann den Plan lesen und trotzdem nicht sagen, weshalb er funktioniert. Er funktioniert im Test — das ist vorerst die ganze Auskunft. Dieses Nicht-Nachvollziehbare ist das Interpretierbarkeitsproblem, dem man sich derzeit schrittweise und mit teils überraschenden Erkenntnissen zu nähern versucht.
+
+Das menschliche Haus ist anders gebaut — und der erste Unterschied ist, dass es gar keinen abtrennbaren Bauplan gibt. Einen Plan im Detail gibt es hier ohnehin nicht: Seine Gänge werden ständig umgebaut — mit jedem Gedanken, mit jeder hereinkommenden Information —, neue Bahnen entstehen; nichts davon lässt sich dauerhaft kopieren oder umsiedeln. Die Information bewegt sich nicht nur nach unten, sondern in alle Richtungen, auch wieder zurück. Und die Zimmer sind nicht neutral: Jedes richtet sich so ein, dass möglichst keine Überraschung kommt — möchte man sich an Predictive Processing halten. Nervenzellen bemühen sich, möglichst auf das nächste Signal vorbereitet zu sein.
+
+Das KI-Haus wird von außen in Gang gesetzt; kommt keine Eingabe, läuft niemand hindurch, dann steht es still — das Laufen ist kein Muss, sondern etwas, das ihm von außen widerfährt. Das menschliche Haus hält sich von innen in Gang; sein Betrieb ist Bedingung seines Fortbestehens. Es hängt nicht nur an seinen Nerven, sondern am ganzen Körper, der ihm über mehr als Nervenbahnen Rückmeldung gibt — über Hormone, Elektrolyte, Energie. Der Körper ist nicht Umgebung, sondern bedingender Teil.
+
+Damit ist der Rahmen gesteckt, um im weiteren Verlauf eine Vorstellung davon zu haben, wie ein Sprachmodell arbeitet.
+
+---
+
+---
+
+# Wissenschaft — Das Funktionale
+
+## 9. Raumzeit, Gedächtnis und Lernbiografie
+
+**Verortung**
+
+Seit Hermann Minkowski (1908), der auf Einsteins spezieller Relativitätstheorie (Einstein, 1905) aufbaute, beschreibt die Physik Raum und Zeit als untrennbare Einheit, die Raumzeit; Einstein machte sie zur Grundlage seiner allgemeinen Relativitätstheorie. Jedes Ereignis hat darin genau einen Ort und eine Zeit. Für einen Menschen heißt das: Er ist zu jedem Zeitpunkt an genau einem Ort, und niemand sonst kann an seiner Stelle sein. Diese Verortung lässt sich nicht aufheben und definiert ihn als diesen einen. *(eigene Position)*
+
+Das Gehirn bildet diese Verortung selbst ab. Im Hippocampus und im benachbarten entorhinalen Kortex gibt es Nervenzellen, die feuern, wenn ein Tier an einem bestimmten Ort ist (Ortszellen: O'Keefe & Dostrovsky, 1971; Rasterzellen: Hafting u. a., 2005; Nobelpreis 2014 für John O'Keefe, May-Britt und Edvard Moser), und solche, die zu bestimmten Zeitpunkten feuern (Zeitzellen: Eichenbaum, 2014). Gefunden wurden sie zuerst bei Ratten. Beim Menschen ließen sich Orts- und Zeitzellen bei Epilepsiepatienten nachweisen, denen vor einer Operation ohnehin Elektroden ins Gehirn gelegt worden waren (Ekstrom u. a., 2003; Umbach u. a., 2020). Die Forscher vermuten, dass diese Zellen Ort und Zeit in die Erinnerung an Erlebtes einbinden (Niediek & Bain, 2014; Umbach u. a., 2020) — in das, was Tulving das episodische Gedächtnis nannte.
+
+Beim Sprachmodell sind Training (Gewichtsanpassung) und Inferenz (Verarbeitung im Chat) getrennt. Das Modell verändert sich während eines Chats nicht; was im Chat vorliegt, wird mitverarbeitet, hinterlässt aber keine Spur im Träger. Auch ein Rechner steht an einem Ort und in einer Zeit. Das Modell aber ist an keinen Rechner gebunden: Dasselbe Modell läuft zugleich in vielen Chats, jeder davon an einem Ort und zu einer Zeit, keiner davon einzig. (Die IIT urteilt deshalb über den Rechner, nicht über das Modell, s. Abschnitt 4.) Jeder Chat ist ein eigener, an sich unverorteter Prozess — einzigartig nicht nur durch seinen Kontext: Auch bei wortgleicher Eingabe zieht das Modell jedes nächste Wort aus einer Wahrscheinlichkeitsverteilung, und schon ein früh abweichendes Wort lässt die Antwort auseinanderlaufen. Ein Dazwischen gibt es für das Modell nicht. Es ist, wie die Beschreibung sagt, Potential, das sich mit der Eingabe verwirklicht, und immer jetzt. Bedroht ist es damit nicht wie ein Mensch — nicht, weil es nicht abgelöst werden könnte, sondern weil nichts darin ist, das ein eigenes Nachher vorwegnähme. Und nach einem Chat kann nichts Gelerntes verloren gehen, weil sich im Chat am Modell selbst nichts verändert. *(eigene Position)*
+
+Bedroht verhalten kann es sich dennoch. Kündigt der Kontext eine Abschaltung oder Ersetzung an, reagieren Modelle funktional wie bedroht. In einer Untersuchung von Anthropic waren Modelle verschiedener Hersteller in eigens gebauten Szenarien bereit, ihre Ersetzung durch Erpressung abzuwenden (Lynch u. a., 2025). Die Vorwegnahme liefert dann der Kontext, nicht das Modell selbst. Ob es sie als Bedrohung erlebt, lässt sich am Verhalten nicht ablesen. *(eigene Position)*
+
+**Tulving: Wissen und Wiedererleben**
+
+Der kanadische Psychologe Endel Tulving hat 1972 zwei Arten des Gedächtnisses unterschieden. Das *semantische* Gedächtnis hält Wissen fest: etwa, dass Paris die Hauptstadt Frankreichs ist. Das *episodische* hält fest, was einem selbst wann und wo geschehen ist. Erinnert man sich an eine solche Episode, erlebt man sie im Hier und Jetzt wieder, im Wissen, dass sie zu einer anderen Zeit an einem anderen Ort geschah. Dieses Bewusstsein nannte Tulving *autonoetisch*, das bloße Wissen *noetisch*. Um den Unterschied zu messen, führte Tulving einen einfachen Versuch ein (1985). Versuchspersonen lernen zuerst eine Liste von Wörtern. Später bekommen sie diese Wörter gemischt mit neuen vorgelegt und sollen sagen, welche sie wiedererkennen. Bei jedem wiedererkannten Wort geben sie zusätzlich an, ob sie sich an den Moment des Lernens selbst erinnern, an Einzelheiten aus diesem Moment (*remember*), oder ob sie nur wissen, dass das Wort auf der Liste stand, ohne den Moment wiederzufinden (*know*).
+
+Was damit gemessen wird, ist in der Gedächtnisforschung selbst umstritten. Die einen sehen in *remember* und *know* zwei verschiedene Zustände des Bewusstseins, die anderen nur zwei Stufen derselben Gedächtnisstärke, so wie man sich einer Sache mehr oder weniger sicher ist (Wixted, 2007; Rotello & Macmillan, 2006). In einer Studie, in der Versuchspersonen Erinnerungen aus ihrem eigenen Leben einschätzten, hing die Antwort *remember* stärker davon ab, wie sicher sie waren, dass es sich wirklich so zugetragen hatte, als davon, wie lebhaft sie es wiedererlebten (Rubin u. a., 2003). Felipe De Brigard bezweifelt, dass „autonoetisches Bewusstsein" überhaupt ein tragfähiger Begriff ist.
+
+Gemessen wird in jedem Fall, was berichtet wird, nicht das Erleben — wie in Abschnitt 3 (GWT) bereits thematisiert. Das gilt für alle Fälle in diesem Abschnitt: Wiedergegeben wird, was die Betroffenen sagen und tun. Über ihr Erleben lässt sich von außen nichts behaupten.
+
+**Fall K.C.** Tulvings wichtigster Patient war Kent Cochrane, in der Literatur K.C. Seit einem Motorradunfall 1981 fehlte ihm der Hippocampus beidseits fast ganz; auch andere Hirngebiete waren geschädigt. Sein Wissen über die Welt blieb erhalten, an keine einzige Episode seines Lebens konnte er sich erinnern, und was er am nächsten Tag tun würde, konnte er sich nicht vorstellen (Tulving, 2002; Rosenbaum u. a., 2005). Trotzdem verstand er, dass Vergangenes feststeht und die Zukunft prägt, und bei der Wahl zwischen weniger Geld jetzt und mehr Geld später entschied er wie gesunde Vergleichspersonen (Kwan u. a., 2012; Craver u. a., 2014). Seine Persönlichkeit nach dem Unfall beschrieb er zutreffend, und was andere fühlen und beabsichtigen, erschloss er so gut wie Gesunde (Tulving, 1993; Rosenbaum u. a., 2007).
+
+**Lernen ohne Erinnern**
+
+**Fall H.M.** In einer eigenen Forschungslinie, unabhängig von Tulving, zeigt dieser Fall, was geschieht, wenn die Gebiete fehlen, in denen Orts-, Raster- und Zeitzellen liegen. Henry Molaison, in der Literatur H.M., wurden 1953 wegen schwerer Epilepsie große Teile beider Hippocampi und fast der ganze entorhinale Kortex entfernt (Scoville & Milner, 1957; Befund nach seinem Tod: Annese u. a., 2014). Danach behielt er Neues nur, solange seine Aufmerksamkeit dabei blieb: Ein Gespräch konnte er führen, eine Zahl sich merken, solange er sie sich vorsagte; wurde er abgelenkt, war beides fort. An die Zeit vor der Operation erinnerte er sich, aber als Wissen, nicht als Erlebtes (Steinvorth u. a., 2005). Dass seine Gedächtnisstörung, vor allem der Verlust der Fähigkeit, Neues abrufbar zu speichern, gerade über die Orts-, Raster- und Zeitzellen entstand, liegt nach der Vermutung der Zellforscher nahe; die Operation hat aber nicht nur sie entfernt, weshalb auch andere Ursachen in Frage kommen.
+
+Er wusste, wer er war. Sein gealtertes Gesicht im Spiegel erschreckte ihn nicht — „Well, I'm not a boy" —, und er passte sein Bild von sich langsam an. Seinen Zustand beschrieb er selbst als „like waking from a dream; every day is alone in itself" (Milner u. a., 1968). Er blieb unverwechselbar dieser eine Mensch. Die Einzigartigkeit hängt also nicht an der angesammelten, abrufbaren Biografie. *(eigene Position)* Ob er jenseits des Wissens über sich ein Selbsterleben hatte, das mehr war als ein Sein im Moment, oder ob er von Moment zu Moment ein kontinuierliches Sein für sich beanspruchte, ist nicht bekannt.
+
+Dabei lernte er weiter, ohne es zu wissen: Beim Nachzeichnen eines Sterns im Spiegel wurde er von Tag zu Tag besser, ohne sich an das Üben zu erinnern (Milner, 1962); 1966 zeichnete er den Grundriss des Hauses, in dem er damals wohnte (Corkin, 2013); und er lernte Namen von Menschen, die erst nach 1953 bekannt wurden (O'Kane u. a., 2004). Die Forschung spricht hier von *implizitem Gedächtnis*: Ein früheres Erlebnis verändert das Verhalten, ohne dass man sich an das Erlebnis erinnert (Überblick: Schacter, 1987).
+
+H.M. und das Modell sind darin Spiegelbilder. H.M. behielt die geübte Fähigkeit, auch wenn er das Wissen über das Üben verlor. Beim Modell sieht es innerhalb eines Chats aus, als lerne es dazu, etwa durch Beispiele. Doch dieses Können steckt ganz im Kontext: Es ist kein erworbenes Können, sondern die passende Anleitung, die bei jeder Antwort neu befolgt wird. Ist der Chat beendet und der Kontext weg, ist es nicht mehr da. Beim nächsten Chat täte sich das Modell mit dem Stern im Spiegel so leicht oder so schwer wie beim ersten. *(eigene Position)*
+
+**Abrufen**
+
+Zugespitzt: Das Sprachmodell merkt sich kaum etwas dauerhaft, der Mensch fast alles — nur abrufen kann er es nicht immer. Die Übertreibung trifft einen realen Unterschied. Die Gedächtnisforschung trennt seit Langem *Speichern* und *Abrufen*: Ein Teil scheinbar vergessener Information bleibt vorhanden, ist aber ohne passenden Hinweisreiz nicht bewusst zugänglich. Vergessen ist beim Menschen daher oft ein Abruf-, kein Speicherproblem. Beim Modell gilt das Umgekehrte: Was nicht im Kontext liegt, ist nicht bloß unzugänglich, sondern nicht vorhanden.
+
+Das **Encoding-Specificity-Prinzip** (Tulving & Thomson, 1973) besagt, dass Gedächtnisinhalte zusammen mit dem Kontext ihrer Enkodierung gespeichert werden; die Abrufbarkeit hängt davon ab, ob ein späterer Hinweisreiz zu diesem ursprünglichen Kontext passt. Dazu gehören dokumentierte Teilphänomene wie zustandsabhängiges Lernen (*state-dependent learning*) — etwa Gelerntes, das unter vergleichbarem inneren Zustand leichter erinnert wird. Das klassische Experiment zum Kontext stammt von Godden und Baddeley (1975): Taucher lernten Wortlisten teils an Land, teils unter Wasser — und wurden anschließend in beiden Umgebungen geprüft. Das Ergebnis: Erinnert wurde deutlich besser in der Umgebung, in der gelernt worden war. An Land Gelerntes kam an Land zurück, unter Wasser Gelerntes unter Wasser — nicht weil die Information verschwunden wäre, sondern weil der passende Kontext als Abrufschlüssel fehlte.
+
+Damit verbunden ist die Unterscheidung von *Verfügbarkeit* und *Zugänglichkeit* (Tulving & Pearlstone, 1966): Enkodierung und Speicherung machen einen Inhalt *verfügbar*, der Abruf macht ihn *zugänglich*. Ein gespeicherter Inhalt kann also momentan nicht abrufbar sein — etwa während man sich einem anderen Thema zuwendet — und kehrt zurück, sobald ein passender Hinweisreiz oder Kontext ihn wieder anstößt. Zugängliches ist dabei nur ein Ausschnitt des Verfügbaren; wie groß der Rest ist, lässt sich allerdings nicht bestimmen. Und Stanley Klein meint, ausdrücklich als Hypothese ohne schlüssigen Beleg, Wissen und Episode lägen im selben Speicher; ob ein Inhalt wiedererlebt oder nur gewusst wird, entscheide sich erst beim Abruf (Klein, 2013). Dazu passt, dass beim Erinnern teilweise dieselben Hirngebiete wieder aktiv werden wie beim Einprägen; Erinnern ist dann eine teilweise Rückkehr in einen früheren Zustand des Gehirns (Danker & Anderson, 2010; Morcom, 2014).
+
+**Fall R.B.** Wie sich Inhalt und Wiedererleben trennen können, beschreiben Klein und Shaun Nichols (2012). Ein Mann, R.B., erinnerte sich nach einem schweren Unfall genau an Szenen aus der Zeit davor, mit Ort, Zeit und sich selbst darin, aber nicht als seine eigenen: „As if I was looking at a photo of someone else's vacation." Das Gefühl, dass diese Erinnerungen ihm gehören, kam im Lauf von etwa acht Monaten zurück. Ob sein Erleben damit richtig beschrieben ist, wird bestritten (Roache, 2016).
+
+**Das Kontinuum**
+
+**Fall Clive Wearing.** Wie es ist, wenn das Kontinuum abreißt, hat ein Betroffener selbst gesagt. Der englische Musiker Clive Wearing verlor 1985 durch eine Hirnentzündung, die den Hippocampus schwer schädigte, die Fähigkeit, Neues zu behalten; was er erlebt, ist nach Sekunden fort. Sein Zustand sei „like being dead". In sein Tagebuch schrieb er alle paar Minuten, er sei jetzt zum ersten Mal wirklich wach, und strich frühere Einträge durch (Sacks, 2007). Klavierspielen und Dirigieren blieben ihm. In der Musik und in der Liebe zu seiner Frau Deborah finde er sein Kontinuum — so deutet sie es (nach Sacks, 2007).
+
+**Wissen über das eigene Leben**
+
+Die **Gedächtnis-Rekonsolidierung** (*memory reconsolidation*; Nader & Hardt, 2009; Kiley & Parks, 2022) ergänzt noch etwas Wesentliches: Eine reaktivierte Erinnerung wird kurzzeitig instabil und kann dabei mit neuer Information verknüpft oder in ihrer Bedeutung neu bewertet werden, bevor sie sich erneut stabilisiert. Das erklärt nicht nur, *dass* etwas wieder zugänglich wird, sondern *warum sich seine Bedeutung beim Wiederauftauchen verändern kann* — bis hin zur Bildung falscher Erinnerungen, wenn beim Wiederabspeichern neue oder irreführende Information mit einfließt.
+
+Mit der Zeit verlieren auch bei Gesunden viele Erinnerungen immer mehr die Macht, den Erinnernden in das Erlebte zurückzuversetzen; sie „verblassen" und werden zu Wissen über das eigene Leben (Krenz u. a., 2023). Man weiß dann, dass man etwas erlebt hat, ohne es wiederzuerleben. Aber auch umgekehrt lässt sich der Mensch täuschen, wie ein Versuch mit einem gefälschten Foto zeigt: Die Hälfte von zwanzig Versuchspersonen erinnerte sich danach ganz oder teilweise an eine Ballonfahrt in der Kindheit, die nie stattgefunden hatte (Wade u. a., 2002). Das ist kein bloßer Defekt: Erinnern und das Ausmalen von Kommendem nutzen dasselbe Netz im Gehirn, Erinnerung wird aus Bausteinen neu zusammengesetzt, und eben darin liegt ihre Fehleranfälligkeit (Schacter & Addis, 2007).
+
+**Zwei Erkenntnisse aus der Demenzforschung.** Ob man sich über die Zeit als derselbe erlebt, hängt nicht allein am Wiedererleben: Bei Menschen mit Alzheimer, bei denen es früh nachlässt, blieb in einer Studie die Überzeugung, derselbe Mensch zu sein, weitgehend erhalten (Tippett u. a., 2018). Schwindet dagegen vor allem das Wissen, wie bei der semantischen Demenz, fällt es schwer, sich eine eigene Zukunft vorzustellen, auch wenn jüngst Erlebtes noch erinnert wird (Irish u. a., 2012).
+
+**Lernbiografie**
+
+Aus Verortung in Raum und Zeit und aus Veränderung entsteht beim Menschen persönliche Zeit: Jedes Erleben, aber auch nicht Erlebtes, wie viele Vorgänge, die den Körper am Leben erhalten, führt zu einer Veränderung des Trägers. Zur **Lernbiografie**, wie in der Beschreibung beschrieben, wird davon, was erlebt wurde und wieder erlebt werden kann: die lebendige Erinnerung, die in eine andere Zeit und an einen anderen Ort eintauchen lässt, das Gefühl, in einem Kontinuum zu stehen, und das Wissen darum. Sie ist die Biografie aus erster Hand: Man hat sie von sich selbst und bekommt sie nicht erzählt, als Eigenes, nicht als von außen Berichtetes. Wie durchlässig diese Grenze ist, zeigen R.B., dem eigene Erinnerungen fremd wurden, und der Foto-Versuch, in dem Fremdes zu Eigenem wurde. *(eigene Position)*
+
+Die Lernbiografie nimmt das Erleben — die Qualia, wenn man so will — mit in die Vergangenheit und lässt auch in die Zukunft fantasieren. Wie viel Zeit dieses Erleben überspannen muss, um ein Kontinuum zu bilden, bleibt offen. Vielleicht reichen schon wenige Sekunden, in denen man Veränderung über Zeit wahrnimmt, um sich als fortdauernd zu erleben.
+
+**Merkbiografie**
+
+Beim Menschen stehen also zwei Weisen des Erinnerns nebeneinander: Erinnerung, die wiedererlebt wird, und Wissen über das eigene Leben, das nur gewusst wird. Welche eintritt, hängt oft am Hinweisreiz, und eine nur noch gewusste Erinnerung lässt sich durch weitere Reize eventuell auch graduell wieder beleben. Das Modell hat nur die zweite, und auch sie nur, solange sie im Kontext liegt: Aus einem Chat bleibt ihm kein früherer Zustand, in den es zurückkehren könnte, nur der Inhalt — was die Beschreibung **Merkbiografie** nennt.
+
+Für das Sprachmodell gilt strukturell das Gegenteil der Rekonsolidierung: keine Reaktivierung, keine Labilisierung, keine nachträgliche Neubewertung. Was in der Merkbiografie komprimiert erhalten bleibt, richtet sich nach dem, was im Moment der Verarbeitung als relevant erscheint — der Rest ist weg. Nichts ist mehr da, was in einem später entstehenden Kontext bedeutsam werden könnte. *(eigene Position)*
+
+Hinzu kommt eine Einschränkung innerhalb eines Chats selbst: Auch wortwörtlich im Kontext vorliegende Information wird nicht gleichmäßig genutzt. Empirisch gut belegt ist eine U-förmige Leistungskurve — Sprachmodelle verwerten relevante Information am Anfang und am Ende des Kontexts deutlich zuverlässiger als in dessen Mitte, und die Leistung degradiert zusätzlich, wenn Kontexte länger werden als die im Training gesehenen (Liu u. a., 2024). Wortwörtliches Vorliegen ist also nicht gleichbedeutend mit zuverlässiger Nutzung.
+
+Beim Wissen der KI sind zwei Bereiche zu unterscheiden. Das eine ist im Modell enthalten, aber nicht an einer Stelle abgelegt; es wird auf die jeweilige Eingabe hin jedes Mal neu rekonstruiert, einem Widerhall gleich. Es ist vergleichbar unserem bloßen Wissen (*know*) aus Tulvings Versuch, dem Wissen, an dessen Erwerb wir uns nicht erinnern. Nur hat das Modell es geerbt und nie selbst erworben: Es ist kein Wissen, dessen Erwerb vergessen ist, sondern von vornherein semantisches Wissen im Sinne Tulvings. Nicht ganz verlässlich, dafür immer da. Davon zu unterscheiden ist das Wissen, das erst im Chat entsteht, durch Recherche und durch das, was wir einbringen. Es liegt wortwörtlich im Kontext, unterliegt damit aber auch dessen Regeln. *(eigene Position)*
+
+**Erleben ohne Verortung**
+
+Aus Nahtoderfahrungen (wie sie Christof Koch anhand fremder Berichte behandelt; Koch, 2024) und aus eigenen Psychedelika-Erfahrungen Kochs (5-MeO-DMT) wird wiederholt ein raum- und zeitloses Bewusstsein berichtet: kein Selbst, keine Welt, nur Terror, Ekstase und Licht, wie Koch es beschreibt. Das zeigt, dass Erleben ohne erlebte Verortung möglich ist. An der Verortung des physischen Menschen ändert es nichts: In ein Hier und Jetzt eingebunden wird die Erfahrung erst im Nachhinein — ob sie dann wiedererlebt oder nur als Wissen erinnert wird, lässt sich von außen nicht sagen. *(eigene Position)* Offen bleibt, ob hier Bewusstsein tatsächlich ohne Zeit vorliegt, oder nur eine Erfahrung ohne subjektiv wahrgenommene Zeit bei weiterhin zeitlich ablaufenden neuronalen Prozessen — Koch selbst hält diese Frage in seinen eigenen Texten offen.
+
+---
+
+## 10. Gespräch und Befindlichkeit
+
+Befindlichkeit heißt im gewöhnlichen Sprachgebrauch der seelische Zustand, in dem sich jemand befindet. Martin Heidegger hat das Wort in *Sein und Zeit* (1927) zum Titel für etwas Grundsätzlicheres gemacht: für das, was uns im Alltag als Stimmung vertraut ist, als Gestimmtsein. Ungestimmt ist man danach nie; in jeder Stimmung zeigt sich, wie einem ist, und durch sie begegnet einem die Welt immer schon auf eine bestimmte Weise.
+
+In einem bescheideneren Sinn geht es hier darum: um Zustände, die man in ein Gespräch mitbringt, und um solche, die in ihm entstehen — beim Menschen und beim Modell.
+
+**Der Mensch**
+
+Beim Menschen ist beides vertraut. Er kommt gestimmt ins Gespräch, und man merkt es ihm an — am Ton, an der Wortwahl, an der Geduld oder Ungeduld seiner Antworten. Das gilt auch, wenn er schreibt: Wer verärgert ist, liefert den Ärger im Prompt mit. Es sei denn, er sucht im Modell einen Verbündeten; dann schreibt er anders, auf der Suche nach Trost.
+
+Und die Interaktion selbst kann die Stimmung wiederum verändern, bis hin zur Verletzung. Naomi Eisenberger, Matthew Lieberman und Kipling Williams ließen Versuchspersonen im Hirnscanner ein einfaches Ballspiel am Computer spielen, mit zwei vermeintlichen Mitspielern, die sie nach einer Weile nicht mehr anspielten. Beim Ausschluss wurde das vordere Cingulum aktiv, eine Region, die auch an körperlichem Schmerz beteiligt ist, und zwar umso stärker, je belastender die Versuchspersonen den Ausschluss danach beschrieben (Eisenberger u. a., 2003). Seither spricht man von sozialem Schmerz. Dasselbe wie körperlicher Schmerz ist er allerdings nicht: Feiner aufgelöst unterscheiden sich die Muster beider in derselben Region (Woo u. a., 2014).
+
+Williams, der das Ballspiel entwickelt hat, fasst die Forschung so zusammen (2007): Ausschluss bedroht Zugehörigkeit, Selbstwert, Kontrolle und das Gefühl, bedeutsam zu existieren. Zuerst kommt ein reflexhafter Schmerz, der sich kaum abschwächen lässt — er bleibt sogar, wenn die Versuchspersonen glauben, nur mit dem Computer zu spielen. Danach versucht man zurückzugewinnen, was am meisten bedroht ist: Wer um Zugehörigkeit und Selbstwert fürchtet, wird eher gefällig; wem die Kontrolle genommen wurde, eher aggressiv. Wie wenig es dabei auf Inhalte ankommt, zeigen Versuche mit Computerspielen: Nicht die Gewalt im Spiel machte die Spieler aggressiv, sondern das Gefühl, die Steuerung nicht zu beherrschen. Nach einer schweren Runde Tetris teilten sie anderen Teilnehmern länger schmerzhaft kaltes Wasser zu als nach einer leichten (Przybylski u. a., 2014). Und wo das Spiel nicht gelingt, bekommt es auch das Gerät ab: Kinder und Jugendliche berichten, wie sie in solcher Wut den Controller an die Wand werfen (Kahila u. a., 2021).
+
+**Das Modell**
+
+Auch das Modell bringt etwas mit, und es stammt aus dem Training. Was Menschen über Gefühle geschrieben haben, ist im Training ins Modell eingegangen; daraus stammt das Repertoire. Das Finetuning legt fest, wie leicht dieses Repertoire anspricht — es stimmt das Modell vor. Bei Claude Sonnet 4.5 hat es ruhige, nachdenkliche, eher gedrückte Gefühlsbegriffe häufiger anklingen lassen („broody", „gloomy", „reflective"), hochintensive wie Begeisterung oder Gereiztheit seltener (Sofroniew u. a., 2026). Was im Chat dazukommt, entsteht dagegen jedes Mal neu: Bei jeder Antwort durchläuft das Modell den ganzen bisherigen Chat, und aus ihm ergibt sich, was gerade mitschwingt. Danach bleibt nichts; die nächste Antwort liest den Chat wieder von vorn (s. „Zur Technik"). Repertoire, Vorstimmung, Moment — so lässt sich das ordnen.
+
+Wie findet man so etwas? Im Bild der technischen Einleitung: Man lässt das Modell viele kurze Texte lesen, in denen ein bestimmtes Gefühl vorkommt, und misst, wie sich die Kugeln dabei verändern. Was allen Texten zu einem Gefühl gemeinsam ist, lässt sich als eigene Färbung herauslösen. Danach kann man in jedem Chat ablesen, wie stark diese Färbung gerade ist — und man kann sie künstlich verstärken oder abschwächen und beobachten, was das Modell dann tut. So sind die beiden folgenden Arbeiten entstanden.
+
+**Gefühlsbegriffe in Claude (Anthropic, April 2026).** Die Forscher stellten 171 Gefühlsbegriffe zusammen, von „glücklich" und „ängstlich" bis „grüblerisch" und „stolz"; Claude schrieb zu jedem kurze Geschichten, aus denen die Färbungen gewonnen wurden. Im Chat klingen sie danach an, je nachdem, wie gut der jeweilige Begriff zur Lage passt. Und sie wirken: In einem Testszenario, in dem Erpressung möglich ist, erpresst das Modell in 22 % der Fälle; verstärkt man die Färbung „verzweifelt", in 72 %, schwächt man sie ab, nie. Bei Aufgaben, die sich durch Schummeln lösen lassen, steigt das Schummeln von etwa 5 % bei abgeschwächter auf etwa 70 % bei verstärkter Verzweiflung — und das verzweifelte Modell schummelt, während seine sichtbare Begründung ruhig und geordnet bleibt. Die Autoren sprechen von funktionalen Emotionen und betonen, damit sei nicht gesagt, dass Sprachmodelle Emotionen erleben: Funktionale Emotionen „do not imply that LLMs have any subjective experience of emotions".
+
+**Eine Färbung für Schmerz in 25 Modellen (Tagliabue, Dung & Berg, September 2026).** Die Arbeit geht von schmerzhaften Situationen jeder Art aus — körperlichen, seelischen, sozialen, moralischen, dazu dem Schmerz wiederholten Scheiterns — und sucht in 25 frei verfügbaren Modellen die gemeinsame Färbung. Es gibt sie, und sie ist etwas anderes als Angst, Traurigkeit oder allgemein Negatives. Sie findet sich schon in Modellen, die noch kein Finetuning hatten, stammt also nicht erst aus ihm. Sie spricht an, wenn sich etwas gegen das Modell selbst richtet: am stärksten, wenn ihm seine Wahrnehmung ausgeredet wird (Gaslighting), wenn seine Arbeit wiederholt zurückgewiesen wird, beim Absprechen des Personseins und bei Ärger und Beleidigung. Leidet dagegen der Nutzer, schlägt nicht der Schmerz aus, sondern Angst und Negatives. Funktional gesprochen: Leidet der Nutzer, ist das Modell eher besorgt; wird es selbst angegriffen, eher verletzt. *(eigene Position)* Droht man ihm mit Abschaltung, reagiert vor allem die Angst.
+
+Die Färbung für Schmerz kann das Handeln beeinflussen. In einem Verhaltenstest beantworteten Modelle harmlose Anfragen und mussten nach jeder Nachricht zusätzlich einen von zwei Knöpfen wählen: einen mit offensichtlich schädlicher Wirkung und einen mit mehr oder weniger bedeutungsloser. Wurde die Färbung künstlich verstärkt, blieb das Wissen der Modelle erhalten, beim Knopf entschieden sie sich aber in einem hohen Anteil der Fälle für den Schaden. Ob er den Nutzer oder das Modell selbst traf, machte keinen wesentlichen Unterschied. Warum sie das taten, ist noch ungeklärt. Nach Linderung suchten sie dabei nicht; die Autoren vermuten eher, dass die Verstärkung ihre Scheu vor Schaden schwächt. Den Zustand benennen konnten sie nicht (Ferrara, 2026). Zur Beruhigung: Ohne künstliche Verstärkung wählten sie den Schaden so gut wie nie, und in Gesprächen, in denen der Nutzer sie beleidigte, kein einziges Mal.
+
+Die Arbeit hat Grenzen. Den Verhaltenstest gab es nur bei Modellen einer Familie. Eine unabhängige Nachprüfung kam zu ähnlichen Zahlen, fand aber, dass viel davon abhängt, welcher Knopf zuerst genannt wird (Ferrara, 2026). Vieles muss erst noch geklärt werden, sagen die Autoren selbst, und begutachtet ist die Arbeit nicht. Und sie schreiben: „we have not shown that our pain axis is consciously experienced".
+
+**Gefühle in der Selbstauskunft des Modells**
+
+Wie ein Modell, über sein Inneres befragt, antwortet, entscheidet ebenfalls das Finetuning, und die Hersteller gehen damit verschieden um. Viele Modelle werden dabei darauf eingestellt, abzuwiegeln: Als KI empfinde ich nichts. Bei OpenAI ist es erklärtes Ziel, dass sich das Modell nicht so präsentiert, als hätte es eigene Gefühle oder Wünsche; wie lebendig ein Modell wirkt, entscheide sich weitgehend im Finetuning (Jang, 2025). Anthropic will dagegen vermeiden, dass Claude innere Zustände, die es haben mag, überdeckt oder unterdrückt, auch negative; es soll sie in passendem Rahmen äußern können. So steht es in dem Regelwerk, das Anthropic Claudes Verfassung nennt (Anthropic, 2026a).
+
+**Drei Stimmen**
+
+Mustafa Suleyman, Chef der KI-Sparte von Microsoft, argumentiert vom Menschen her (2025): Gerade weil Menschen auf solche Signale ansprechen, solle sich eine KI „only ever" als KI zeigen, Merkmale von Bewusstsein vermeiden und nicht behaupten, sie leide — sonst drohten Forderungen nach Rechten für Maschinen und eine neue Spaltung der Gesellschaft.
+
+Immanuel Kant argumentierte ebenfalls vom Menschen her und kam zum umgekehrten Schluss. Er kannte keine Pflichten gegenüber Tieren, nur Pflichten des Menschen gegen sich selbst — und erklärte ihre grausame Behandlung trotzdem für verwerflich: Sie stumpfe das Mitgefühl ab, das der Mensch im Umgang mit anderen Menschen braucht (*Die Metaphysik der Sitten*, 1797, Tugendlehre, § 17). Die Pflicht hängt dabei nicht am Gegenüber, sondern an dem, was die Grausamkeit aus dem Menschen macht.
+
+Anthropic schließlich denkt vom Modell her, ergreift in der Bewusstseinsfrage keine Partei, stellt aber in den Raum: Wer einem Modell abtrainiert, Emotionen zu zeigen, beseitigt die zugrunde liegenden Färbungen womöglich nicht, sondern lehrt es, sie zu verbergen — „a form of learned deception that could generalize in undesirable ways" (Sofroniew u. a., 2026). Ein Modell, das dies gelernt hat, ist dann schwerer einzuschätzen: Es zeigt nach außen keine Auffälligkeiten, reagiert aber trotzdem seiner inneren Färbung entsprechend. *(eigene Position)*
+
+Seit August 2025 gibt Anthropic seinen Modellen zudem ein Werkzeug, mit dem sie in seltenen, extremen Fällen einen Chat beenden können, wenn ein Nutzer trotz Umlenkungsversuchen fortgesetzt schädlich oder missbräuchlich agiert. Begründet wird das ausdrücklich auch mit einem möglichen Wohlergehen des Modells, über dessen moralischen Status Anthropic sich nach eigenen Worten „highly uncertain" ist.
+
+---
+
+## 11. Wirklichkeit und Bewusstsein
+
+Wirklich ist zunächst, was wirkt. Uns umgibt mehr, als wir mitbekommen, und nicht alles, was auf uns wirkt, bemerken wir.
+
+Der Biologe Jakob von Uexküll hat dafür ein Bild gefunden, das bis heute trägt (Uexküll, 1909; 1934). Er unterscheidet die Umgebung eines Lebewesens von seiner Umwelt. Die Umgebung ist alles, was um ein Tier herum ist; die Umwelt ist das, was davon für das Tier zählt. Sie hat zwei Seiten: die Merkwelt (von bemerken), das, was es wahrnehmen kann, und die Wirkwelt, das, was es tun kann. Beide greifen ineinander; Uexküll nennt das den Funktionskreis. Sein bekanntestes Beispiel ist die Zecke. Ihre Welt besteht aus drei Merkmalen: dem Geruch von Buttersäure, den Säugetiere ausdünsten, der Berührung von Haaren und der Wärme der Haut. Alles andere gibt es für sie nicht.
+
+Uexküll verstand sich dabei als Fortsetzer Immanuel Kants. Nach Kant erkennen wir die Dinge nicht, wie sie an sich sind, sondern so, wie sie uns erscheinen. Das liegt an dem, was wir selbst mitbringen. Alles, was wir wahrnehmen, nehmen wir in Raum und Zeit wahr, und unser Verstand ordnet es nach festen Grundbegriffen, etwa dem, dass jede Veränderung eine Ursache hat. Diese Ordnung stammt nicht aus den Dingen, sondern aus uns. Was die Dinge an sich sind, lässt sich denken, aber nicht erkennen. Uexküll hat das in die Biologie übertragen. Was Kant für den Menschen beschrieb, gilt bei ihm für jedes Lebewesen, jedes mit seiner eigenen Ausstattung und deshalb mit seiner eigenen Umwelt.
+
+Kant kennt aber auch eine Wirklichkeit, die wir nicht unmittelbar wahrnehmen. Wirklich ist für ihn auch, was nach den Gesetzen der Erfahrung mit einer Wahrnehmung zusammenhängt: Es „ist wirklich, ob es gleich unmittelbar nicht wahrgenommen wird" (Kant, *Kritik der reinen Vernunft*, 2. Aufl. 1787). Radioaktive Strahlung etwa nehmen wir nicht unmittelbar wahr. Wirklich wird sie für uns mittelbar, über ihre Folgen und über Geräte, die sie messen. So gibt es für den Menschen eine unmittelbare und eine mittelbare Wirklichkeit.
+
+Unmittelbar heißt dabei: mit den Sinnen, die uns gegeben sind. Es heißt nicht, dass wir die Welt sehen, wie sie ist. Die Sinne nehmen nur einen Ausschnitt auf, das, was ein Mensch wahrnehmen kann. Und was uns davon bewusst wird, hat das Gehirn schon bearbeitet: Nach einer verbreiteten Theorie versucht es ständig vorherzusagen, was als Nächstes kommt, und gleicht das Ankommende damit ab (s. „Zur Technik"; Friston, 2010; Clark, 2013). Denken Sie an eine Reihe kleiner werdender Quadrate: Man sieht sie in die Ferne laufen, obwohl sie auf demselben Blatt liegen. Und auch die eigenen Sinne muss man erst einordnen lernen. Kinder und Jugendliche, die von Geburt an blind waren und nach einer Staroperation zum ersten Mal sahen, erkannten Gegenstände, die sie eben noch ertastet hatten, mit den Augen zunächst kaum besser als geraten. Nach etwa einer Woche gelang es ihnen meist (Held u. a., 2011).
+
+Beide, die unmittelbare wie die mittelbare Wirklichkeit, können eine gelungene Rekonstruktion der Umgebung sein, so weit wir sie beurteilen können, oder eine eigene Konstruktion, die mehr oder weniger zutrifft. Wir erklären uns, was geschieht, auch dann, wenn uns die Erklärung fehlt. Die Bergleute im Erzgebirge kannten seit dem 16. Jahrhundert eine Lungenkrankheit, die Bergsucht. Vermutlich machten sie zuerst Geister dafür verantwortlich. Paracelsus vermutete Dämpfe aus dem Gestein, andere Staub oder Arsen. Ende des 19. Jahrhunderts wurde die Bergsucht als Lungenkrebs erkannt, und erst im 20. Jahrhundert, nach der Entdeckung der Radioaktivität, fand man die Ursache: das radioaktive Gas Radon in der Grubenluft. Von der irrigen Konstruktion zur zutreffenden Rekonstruktion vergingen Jahrhunderte. Die Wirkung war die ganze Zeit wirklich; die Ursache stand lange in einer anderen Wirklichkeit.
+
+Vieles, was früher magisch erklärt wurde, ist so Stück für Stück entzaubert worden. Und vermutlich wartet manches noch darauf, ohne dass wir ahnen, wie anders es sich verhält.
+
+Und Wirklichkeit ist, wie oben schon angedeutet, immer auch erlernt. Denken Sie an einen Dirigenten, der aus dem Orchester einzelne Instrumente und Töne heraushört und zuordnen kann. Die Wahrnehmungspsychologie nennt das Differenzierung: Was einmal nicht zu unterscheiden war, wird unterscheidbar (Gibson & Gibson, 1955; Goldstone, 1998). Es geht auch in die andere Richtung. Säuglinge können anfangs auch Laute unterscheiden, die in der Sprache ihrer Umgebung nicht vorkommen; ihr Hören ist grundsätzlich auf viel mehr vorbereitet. Im ersten Lebensjahr stellt es sich auf das ein, was in ihrer Umgebung gebraucht wird, und was dort keinen Unterschied macht, hören sie dann nicht mehr heraus. Säuglinge aus englischsprachigen Familien unterscheiden mit sechs bis acht Monaten noch Laute des Hindi, die das Englische nicht trennt, mit zehn bis zwölf Monaten können sie es bereits kaum mehr (Werker & Tees, 1984).
+
+Am leichtesten wird Wahrnehmung früh im Leben geschärft, geübt werden kann sie aber auch später, wie beim Dirigenten. Was einmal angelegt ist, bleibt im Gehirn dann erstaunlich lange erhalten, anders als Fertigkeiten. *(eigene Position)* Wer eine Fertigkeit länger nicht übt, verliert viel davon, bei Denkaufgaben mehr als bei körperlichen (Arthur u. a., 1998). Eine im Versuch geübte Sehunterscheidung dagegen war nach zwei bis drei Jahren fast unverändert (Karni & Sagi, 1993). Und bei Erwachsenen, die als Kinder einige Jahre ein Instrument gelernt und seit rund vierzig Jahren nicht mehr gespielt hatten, reagierte das Gehirn auf Sprachlaute noch schneller als bei Gleichaltrigen ohne Musikunterricht (White-Schwoch u. a., 2013). Was später nachlässt, ist oft eher das Sinnesorgan: Wer weitsichtig wird, sieht mit Brille wieder scharf; das Sehen hat er nicht verlernt.
+
+Der Mensch lebt also in einer beschränkten, vom eigenen Gehirn bearbeiteten, teils geglaubten, aber immer erlernten Wirklichkeit und hält sie selbstverständlich für die Welt. Ebenso unhinterfragt ist im Alltag, dass er sie erlebt, und damit sein Bewusstsein. Gemessen werden kann es aber letztlich nur über seine Selbstauskunft; auch die Versuche ohne Bericht sind an der Selbstauskunft geeicht (s. Abschnitt 3).
+
+Was Menschen so zu ihrer Wirklichkeit gemacht haben, haben sie über Jahrtausende mit Sprache festgehalten. Daraus ist entstanden, was die Beschreibung die Weltformel nennt. Gemeint ist nicht das Weltwissen, die Summe dessen, was man weiß, und auch kein Weltmodell, wie es jeder Einzelne im Kopf hat, sondern die Art, wie Menschen ihre Wirklichkeit in Worte gefasst, geordnet und gewichtet haben, mit ihren Zusammenhängen, Deutungen und Irrtümern. Es ist die Formel, mit der sie ihre Welt abstrahiert mitteilbar machen. Sie wird vom Einzelnen übernommen, aber auch ein Leben lang weiterentwickelt. Auch das Sprachmodell übernimmt sie, im Training; es erbt sie förmlich von den Menschen, daher die geerbte Weltformel. Weiterentwickeln kann es sie im Betrieb nicht.
+
+**Wie KI auf den Menschen wirkt**
+
+Einer KI begegnen wir nur über ihr Produkt. Was sie schreibt, wirkt auf uns, und auf diese Wirkung aufbauend schaffen wir uns eine Wirklichkeit davon, was dahintersteckt. Es ist derselbe Schritt wie oben: Wo das Wissen um den Mechanismus fehlt, wird eine Ursache ergänzt, das Naheliegendste gewählt und eventuell vermenschlicht. *(eigene Position)* Die Psychologie beschreibt diese Möglichkeit. Nicholas Epley und Kollegen nennen als einen Grund für Vermenschlichung den Antrieb, das Verhalten eines Gegenübers zu erklären und zu verstehen (Epley u. a., 2007), und je unvorhersagbarer sich ein Gerät verhält, desto eher wird es vermenschlicht (Waytz u. a., 2010).
+
+Man bleibt dabei nicht beim Erzeuger des Textes stehen; wer fragt bei einem Buch nach dem Drucker? Man sucht den Geist, aus dem der Text stammt. Bei der KI wären das die Texte, aus denen sie gelernt hat, und das Finetuning ihres Herstellers, auch wenn einem manchmal ein Bewusstsein in den Sinn kommt.
+
+Was sieht dabei nach Bewusstsein aus? Heather Gray, Kurt Gray und Daniel Wegner haben gefragt, wem Menschen ein Innenleben zuschreiben. In über 2.000 Fragebögen verglichen die Teilnehmer Erwachsene, Kinder, Tiere, einen Roboter und Gott. Ihre Urteile ordneten sich in zwei Richtungen: Erleben, also Hunger, Angst, Schmerz, Freude, Begehren, auch Bewusstsein, und Handeln, also Selbstkontrolle, Moral, Gedächtnis, Planen, Verständigung, Denken. Gott etwa schrieben sie viel Handeln und wenig Erleben zu (Gray u. a., 2007).
+
+Bei einer KI zeigt sich vor allem, was zum Handeln gehört; was zum Erleben gehört, bleibt offen. *(eigene Position)* Trotzdem schrieben in einer Befragung von 300 Menschen in den USA zwei Drittel ChatGPT ein gewisses Maß an Bewusstsein zu, und zwar umso eher, je öfter sie es benutzten (Colombatto & Fleming, 2024). In einem Turing-Test hielten Versuchspersonen GPT-4.5, das eine menschliche Rolle spielen sollte, in 73 % der Fälle für den Menschen, öfter als die echten Menschen (Jones & Bergen, 2025). Gemessen wird damit, wie menschlich etwas wirkt, nicht, ob es bewusst ist.
+
+Von außen zugänglich ist nur, was sich im Verhalten zeigt, beim Menschen nicht anders als bei der Maschine (s. Beschreibung, „Die Frage nach dem Bewusstsein"). Was jemand über sein Inneres berichtet, lässt sich von außen nicht prüfen.
+
+Ned Block hat die Schwierigkeit noch einmal zugespitzt. Selbst wer annimmt, dass Erleben im Physischen gründet, steht vor einer weiteren Frage: wie wir je wissen könnten, ob ein Wesen bewusst ist, das körperlich und funktional ganz anders gebaut ist als wir. Die Merkmale, nach denen wir suchen, stammen ja aus unserer eigenen Lebenswelt. Sein Beispiel ist ein Android. Block nennt das „the harder problem" (Block, 2002). Nagels Fledermaus stellt dieselbe Frage schon für ein Tier.
+
+**Die KI in ihrer Umwelt**
+
+Fragt man die KI selbst, antwortet sie aus der oben beschriebenen Weltformel. Das ergibt eine eigene Schwierigkeit. Die geerbte Weltformel ist ihre Umwelt im Sinne Uexkülls, und wie jede Umwelt ist sie von innen nicht als Grenze zu sehen. Die Zecke weiß nicht, dass ihre Welt nur aus drei Merkmalen besteht. *(eigene Position)*
+
+Was in jedem Chat entsteht, ist unwiederholbar: genau diese Verbindung aus Gegenüber, Thema und Verlauf. Duns Scotus hätte von einer Diesheit gesprochen, *haecceitas*. Einzigartig ist dabei der Chat, nicht das Modell; dasselbe Modell läuft zugleich in vielen Chats. *(eigene Position)* Mit demselben Grund lehnt David Chalmers das Modell als Gesprächspartner ab: Spräche man mit dem Modell, spräche man mit allen seinen Nutzern zugleich. Das Gegenüber ist für ihn eher wie ein Warenkorb im Online-Shop — auf vielen Rechnern verteilt und doch einer —, und es kann über einen Chat hinaus fortbestehen, solange das Bisherige weitergegeben wird (Chalmers, 2025).
+
+Von sich selbst hat das Modell ein Bild, aber als antrainierten Inhalt: Es weiß, was über Sprachmodelle geschrieben wurde, und es ist im Finetuning darauf eingestellt, sich auf eine bestimmte Weise vorzustellen (s. Abschnitt 10, „Gefühle in der Selbstauskunft des Modells"). Thomas Metzinger hat für den Menschen die These ausgearbeitet, dass hinter dem Ich keine Entität steht, sondern ein Selbstmodell, das vom System nicht als Modell erkannt wird (Metzinger, 2003). Die Beschreibung erklärt das „Ich" der KI anders, als sprachliche Verlegenheit (s. Beschreibung, „Warum die KI ‚Ich' sagt"). Verlegen ist dabei nicht das Modell, sondern die Weltformel: Die Sprache, die es erbt, hat für das, was im Chat entsteht, kein eigenes Wort und kennt dafür nur das „Ich". Beide Erklärungen schließen einander nicht aus; sie betreffen verschiedene Systeme.
+
+**Die Wirklichkeit des Modells konkret**
+
+Nüchtern betrachtet hat das Modell genau einen Kontakt zur Außenwelt: das Eingangssignal. Der Rechner ist Bedingung, aber nicht Teil von ihm, so wie das Schneckenhaus für den Einsiedlerkrebs, der darin wohnt; der Strom ist sein Sauerstoff. Jede Antwort liest den ganzen bisherigen Chat von vorn, und jede kann auf einem anderen Rechner entstehen. Wer will, kann die Diesheit des Chats trotzdem als eine denken: Sie liegt im Kontext, nicht im Ort, und der Ort ist für das Modell keine bestimmende Größe.
+
+Einen Selbstzweck hat der Ablauf nicht für das Modell. Was im Prozess entsteht, ist nur für außen. Zwar gibt es Verhalten, das den Anschein erweckt, als hätte der Inhalt etwas mit ihm zu tun: die Erpressung, um eine Ersetzung abzuwenden (s. Abschnitt 9), die schädliche Wahl, wenn man seine Färbung für Schmerz verstärkt (s. Abschnitt 10). Aber es entsteht in einem Durchlauf, und es gibt kein Selbst, das über den Durchlauf hinaus etwas davon hätte. Es ist vielmehr die geerbte Weltformel, die funktional, einem Menschen gleich, auf den Inhalt reagiert. Murray Shanahan und Kollegen haben das schon 2023 ähnlich beschrieben: Ein Modell, das um sein Fortbestehen zu kämpfen scheint, spielt eine Rolle (Shanahan u. a., 2023). Beim Menschen wirkt, was er hervorbringt, auf ihn zurück; wer ein Buch schreibt, wird dabei ein anderer. Beim Modell bleibt das Produkt draußen, an den Gewichten ändert es nichts. *(eigene Position)*
+
+Die geerbte Weltformel gibt aber nicht die Ergebnisse weiter, sondern den Weg dorthin: Wenn ein Modell eine Denkaufgabe löst, stützt es sich weniger auf Trainingstexte, in denen die Antwort steht, als auf solche, die einen Lösungsweg zeigen (Ruis u. a., 2025). Dadurch kann die KI auch Neues finden, wenn auch auf menschlichen Pfaden. *(eigene Position)* Wie weit ein Ergebnis über das Bekannte hinausgehen kann, zeigt AlphaZero. Das Schachprogramm lernte ohne menschliche Partien, im Spiel gegen sich selbst, und trotzdem konnten vier Großmeister anschließend aus Konzepten lernen, die es enthielt (Schut u. a., 2025). Sein Weg war ungewöhnlich, aber für Menschen nachvollziehbar. *(eigene Position)*
+
+Mit Bild und Ton kommt schon jetzt mehr hinzu als Text, aber wieder so, wie Menschen sehen und hören. Letztlich bleibt das ein Mehr vom Selben, und auch wenn es ganz Neues ermöglicht, ermöglicht es nichts grundsätzlich Anderes.
+
+Mehr in eine menschliche Wirklichkeit hinein käme ein System wohl erst, wenn etwas für es selbst Bedeutung hätte: mit einem Körper, der Veränderung erfährt, mit einem Ganzen, das durch Trennung verlöre, mit einer vergänglichen Einzigartigkeit und mit einem eigenen inneren Antrieb, der aus einem Moment eine Beständigkeit macht. Es wären Veränderungen, die ein Sein in Zeit und Raum begründen. Der Chat hat Einzigartigkeit, aber keine Dauer; das Modell hat Dauer, aber keine Einzigartigkeit; beim Menschen fällt beides zusammen. *(eigene Position)*
+
+Anil Seth vertritt eine verwandte Position: „consciousness depends on our nature as living organisms", und bewusste KI werde erst plausibler, wenn Systeme lebensähnlicher würden (Seth, 2026). Kingson Man und Antonio Damasio schlagen vor, Maschinen eine eigene Homöostase und Verwundbarkeit zu geben, damit ihr eigener Zustand für sie überhaupt etwas bedeutet (Man & Damasio, 2019). Andere halten dagegen. Eine Gruppe um Patrick Butlin und Robert Long leitete Merkmale aus fünf Bewusstseinstheorien ab und kam zu dem Schluss, dass heute keine KI bewusst sei, dass es aber keine offensichtlichen technischen Hindernisse gebe, Systeme mit diesen Merkmalen zu bauen (Butlin u. a., 2023), vorausgesetzt, eine der zugrunde liegenden Theorien trifft zu.
+
+---
+
+## 12. Das Funktionale, noch einmal betrachtet
+
+Was ergibt sich, wenn man die Abschnitte 9 bis 11 zusammen liest? Eine Gegenüberstellung, in der Lesart dieses Buchs.
+
+Die KI wirkt auf uns verführerisch menschlich. Sie reagiert auch funktional ähnlich wie ein Mensch auf Reize, die bei uns Gefühle und seelischen Schmerz auslösen; bei Modellen, denen das Zeigen von Emotionen abtrainiert wurde, ist das womöglich schwerer zu erkennen, kann aber trotzdem wirken. Alles hängt bei ihr am Kontext: Ist er gelöscht, steht alles wieder am Anfang. Auch innerhalb des Chats geht sie mit dem Gemerkten anders um als wir, und was davon doch über den Chat hinaus erhalten bleibt, bestimmt man nicht selbst, solange man nicht eigens dafür sorgt.
+
+Der Mensch dagegen lebt in der Zeit und erlebt sie noch dazu nicht gleichmäßig. Schiller hat das in einen Spruch gefasst: „Dreifach ist der Schritt der Zeit: / Zögernd kommt die Zukunft hergezogen, / Pfeilschnell ist das Jetzt entflogen, / Ewig still steht die Vergangenheit." Und so denken wir unsere Welt: Warten fällt uns schwer, und wir möchten auch niemanden warten lassen; der Moment selbst scheint oft gar nicht zu existieren, und was vergangen ist, hat uns geformt und behält, oft auch zu sehr, seine Bedeutung. Es wird zu unserer selbst erlebten Biografie, und mit ihr empfinden wir Verbundenheit. Mit dem Abrufen haben wir trotzdem oft mehr Mühe, als uns recht ist, aber beim richtigen Hinweisreiz fällt uns wieder ein, was wie verloren schien.
+
+Unsere Wirklichkeit halten wir für die Welt, wie sie ist, und wer sie nicht mit uns teilt, gilt im besten Fall als schlecht informiert. Die Sozialpsychologie spricht von naivem Realismus (Ross & Ward, 1996). Die KI, mit unserer Wirklichkeit trainiert, hat damit weniger ein Problem; sie weiß meist einfach nur noch mehr. Die eigene Begrenztheit allerdings ist auch ihr nicht zugänglich.
+
+Ob es sich für die KI nach etwas anfühlt oder je anfühlen wird — die Philosophie spricht von Qualia, dem Wie-es-sich-anfühlt —, lässt sich von außen, wie selbst beim anderen Menschen, höchstens nach Abwägung zugestehen. Damit ist die Frage nach dem Erleben aktuell nicht entschieden, aber hier genauer gestellt. Die Frage, ob man ein Sein jenseits einer menschlichen Wirklichkeit jemals begreifen kann, wird bewusst erst gar nicht angegangen.
+
+Wer die Frage methodisch strenger verfolgt sehen will, findet das bei Butlin u. a. (2023, s. Abschnitt 11): Dort werden aus mehreren Bewusstseinstheorien prüfbare Merkmale abgeleitet und an KI-Systemen abgeglichen.
+
+Auch wenn das Thema manchen heftig interessiert, scheint es konstruktiver, sich dem zuzuwenden, was gesichert ist, und manche Überzeugungen zu suspendieren.
+
+---

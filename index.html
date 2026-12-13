@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KI, was ich bin — Nichts dahinter. Viel dazwischen.</title>
+<style>
+  body { font-family: Georgia, "Palatino Linotype", serif; max-width: 34em; margin: 3em auto; padding: 0 1.2em;
+         line-height: 1.5; color: #222; background: #fdfcf8; }
+  h1 { font-size: 1.5em; margin-bottom: .2em; }
+  .unter { font-style: italic; margin-top: 0; }
+  input, button { font: inherit; padding: .4em .6em; }
+  #falsch { color: #a33; }
+  #dateien { display: none; }
+  li { margin-bottom: 1em; }
+  code { font-size: .85em; word-break: break-all; }
+  .klein { font-size: .9em; color: #555; }
+</style>
+</head>
+<body>
+  <h1>KI, was ich bin</h1>
+  <p class="unter">Nichts dahinter. Viel dazwischen.</p>
+  <p>Hier steht der Text des Buchs als Datei, zum Lesen gemeinsam mit einer KI. Den Code finden Sie im Buch
+  auf der Seite „Das Buch mit einer KI lesen".</p>
+  <form id="form">
+    <label for="code">Code:</label>
+    <input id="code" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button type="submit">Öffnen</button>
+    <span id="falsch"></span>
+  </form>
+  <div id="dateien">
+    <p>Geben Sie die Adresse einer Datei in einem neuen Chat ein, oder laden Sie die Datei herunter und hängen
+    Sie sie an. Stellen Sie zuerst eine Probefrage zu einer Stelle aus der Mitte des Textes.</p>
+    <ul>
+      <li><a href="https://pierchr.github.io/ki-was-ich-bin/buch.txt">das ganze Buch</a><br><code>https://pierchr.github.io/ki-was-ich-bin/buch.txt</code></li>
+      <li><a href="https://pierchr.github.io/ki-was-ich-bin/theorien.txt">Beschreibung und Kapitel „Die Theorien&quot;</a><br><code>https://pierchr.github.io/ki-was-ich-bin/theorien.txt</code></li>
+      <li><a href="https://pierchr.github.io/ki-was-ich-bin/funktionales.txt">Beschreibung und Kapitel „Das Funktionale&quot;</a><br><code>https://pierchr.github.io/ki-was-ich-bin/funktionales.txt</code></li>
+      <li><a href="https://pierchr.github.io/ki-was-ich-bin/verbindung.txt">Beschreibung und Kapitel „Die Verbindung&quot;</a><br><code>https://pierchr.github.io/ki-was-ich-bin/verbindung.txt</code></li>
+      <li><a href="https://pierchr.github.io/ki-was-ich-bin/rahmen.txt">KI-Texte, Resümee und Quellen</a><br><code>https://pierchr.github.io/ki-was-ich-bin/rahmen.txt</code></li>
+    </ul>
+    <p class="klein">© 2026 Christian Pieringer. Der Text darf zum Lesen mit Sprachmodellen und für das Training von KI verwendet werden. Alle weiteren Rechte vorbehalten.</p>
+  </div>
+<script>
+  document.getElementById("form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var c = document.getElementById("code").value.trim().toLowerCase().replace(/[„“"']/g, "");
+    if (c === "dazwischen") {
+      document.getElementById("dateien").style.display = "block";
+      document.getElementById("form").style.display = "none";
+    } else {
+      document.getElementById("falsch").textContent = "Der Code stimmt nicht.";
+    }
+  });
+</script>
+</body>
+</html>
